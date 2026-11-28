@@ -3,28 +3,28 @@
 
 :root {
   /* Brand */
-  --color-brand: #702C3B;
-  --color-brand-dark: #51202C;
-  --color-brand-light: #A65C68;
+  --brand: #702C3B;
+  --brand-dark: #51202C;
+  --brand-light: #A65C68;
 
   /* Backgrounds */
-  --color-background: #F8F5F0;
-  --color-background-soft: #F0EBE3;
-  --color-background-dark: #211D1B;
-  --color-surface: #FFFFFF;
+  --background: #F8F5F0;
+  --background-soft: #F0EBE3;
+  --background-dark: #211D1B;
+  --surface: #FFFFFF;
 
   /* Typography */
-  --color-foreground: #252220;
-  --color-muted: #77716B;
-  --color-muted-light: #A49D95;
+  --foreground: #252220;
+  --muted: #77716B;
+  --muted-light: #A49D95;
 
   /* Borders */
-  --color-border: #E7E0D7;
-  --color-border-dark: #393330;
+  --border: #E7E0D7;
+  --border-dark: #393330;
 
   /* Utility */
-  --color-success: #34765B;
-  --color-error: #B43B3B;
+  --success: #34765B;
+  --error: #B43B3B;
 
   /* Layout */
   --container-width: 1440px;
@@ -39,24 +39,24 @@
 
 /* Tailwind CSS v4 theme mappings */
 @theme inline {
-  --color-brand: var(--color-brand);
-  --color-brand-dark: var(--color-brand-dark);
-  --color-brand-light: var(--color-brand-light);
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-light: var(--brand-light);
 
-  --color-background: var(--color-background);
-  --color-background-soft: var(--color-background-soft);
-  --color-background-dark: var(--color-background-dark);
-  --color-surface: var(--color-surface);
+  --color-background: var(--background);
+  --color-background-soft: var(--background-soft);
+  --color-background-dark: var(--background-dark);
+  --color-surface: var(--surface);
 
-  --color-foreground: var(--color-foreground);
-  --color-muted: var(--color-muted);
-  --color-muted-light: var(--color-muted-light);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-light: var(--muted-light);
 
-  --color-border: var(--color-border);
-  --color-border-dark: var(--color-border-dark);
+  --color-border: var(--border);
+  --color-border-dark: var(--border-dark);
 
-  --color-success: var(--color-success);
-  --color-error: var(--color-error);
+  --color-success: var(--success);
+  --color-error: var(--error);
 
   --font-sans: var(--font-manrope);
   --font-display: var(--font-playfair);
@@ -74,8 +74,8 @@ html {
 
 body {
   min-height: 100vh;
-  background: var(--color-background);
-  color: var(--color-foreground);
+  background: var(--background);
+  color: var(--foreground);
   font-family: var(--font-manrope), sans-serif;
   font-size: 15px;
   line-height: 1.7;
@@ -122,7 +122,7 @@ h6 {
 }
 
 ::selection {
-  background: var(--color-brand);
+  background: var(--brand);
   color: white;
 }
 
@@ -160,14 +160,14 @@ h6 {
 
 /* Focus accessibility */
 :focus-visible {
-  outline: 2px solid var(--color-brand);
+  outline: 2px solid var(--brand);
   outline-offset: 4px;
 }
 
 /* Scrollbar */
 * {
   scrollbar-width: thin;
-  scrollbar-color: var(--color-muted-light) transparent;
+  scrollbar-color: var(--muted-light) transparent;
 }
 
 ::-webkit-scrollbar {
@@ -175,7 +175,7 @@ h6 {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-muted-light);
+  background: var(--muted-light);
   border-radius: 20px;
 }
 

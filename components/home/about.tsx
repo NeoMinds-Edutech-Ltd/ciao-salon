@@ -73,7 +73,7 @@ export function AboutSection() {
 
                         <Link
                             href="/about"
-                            className="group mt-10 inline-flex items-center gap-3 rounded-full bg-background-dark px-7 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-brand"
+                            className="group mt-10 inline-flex items-center gap-3 rounded-full bg-background-dark px-7 py-4 text-sm font-semibold !text-white transition-colors duration-300 hover:bg-brand"
                         >
                             More About Ciao
 

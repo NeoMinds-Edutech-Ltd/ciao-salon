@@ -94,7 +94,7 @@ export function HeroSection() {
 
                         <Link
                             href="/services"
-                            className="inline-flex items-center justify-center gap-2 rounded-full border border-white/35 px-8 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:border-white hover:bg-white hover:text-foreground"
+                            className="inline-flex items-center justify-center gap-2 rounded-full border border-white/35 px-8 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:border-white hover:bg-white hover:!text-foreground"
                         >
                             {hero.secondaryCta}
                         </Link>
