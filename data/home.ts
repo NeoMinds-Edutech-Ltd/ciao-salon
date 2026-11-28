@@ -111,3 +111,103 @@ export const homeContent = {
         },
     ],
 };
+
+
+
+export const galleryContent = {
+    eyebrow: "THE CIAO STANDARD",
+    title: "A closer look at the craft.",
+    description:
+        "From clean fades to carefully finished styles, take a look at the work, atmosphere, and attention to detail that define the Ciao experience.",
+    images: [
+        {
+            id: "gallery-01",
+            src: "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1000&q=80",
+            alt: "Barber creating a precise fade haircut",
+            label: "Precision fades",
+            className: "md:col-span-2 md:row-span-2",
+        },
+        {
+            id: "gallery-02",
+            src: "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80",
+            alt: "Detailed beard grooming in progress",
+            label: "Beard detailing",
+            className: "",
+        },
+        {
+            id: "gallery-03",
+            src: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80",
+            alt: "Interior of a contemporary barbershop",
+            label: "The Ciao atmosphere",
+            className: "",
+        },
+        {
+            id: "gallery-04",
+            src: "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80",
+            alt: "Barber carefully finishing a client's haircut",
+            label: "The finishing touch",
+            className: "",
+        },
+    ],
+};
+
+export const testimonialsContent = {
+    eyebrow: "A WORD FROM OUR CLIENTS",
+    title: "Good experiences speak for themselves.",
+    description:
+        "A great grooming experience is one worth coming back for. Here's what clients can say about their time at Ciao.",
+    testimonials: [
+        {
+            id: "review-01",
+            quote:
+                "The attention to detail made all the difference. The experience was relaxed, professional, and the result was exactly what I wanted.",
+            name: "Client review",
+            service: "Haircut experience",
+        },
+        {
+            id: "review-02",
+            quote:
+                "A welcoming atmosphere and a barber who actually takes the time to understand the style you're going for. Highly recommended.",
+            name: "Client review",
+            service: "Grooming experience",
+        },
+        {
+            id: "review-03",
+            quote:
+                "From the service to the final result, everything felt considered. It's the kind of place you look forward to visiting again.",
+            name: "Client review",
+            service: "Overall experience",
+        },
+    ],
+};
+
+export const visitContent = {
+    eyebrow: "PLAN YOUR VISIT",
+    title: "Make time for a better grooming experience.",
+    description:
+        "Visit Ciao Salon in Houston, Texas. Get in touch with our team or book your next appointment at a time that works for you.",
+    location: {
+        name: "Ciao Salon",
+        address: "Houston, Texas, USA",
+        directionsUrl:
+            "https://www.google.com/maps/search/?api=1&query=Ciao+Salon+Houston+Texas",
+    },
+    // Replace these illustrative hours with the salon's confirmed schedule.
+    hours: [
+        { day: "Monday – Friday", time: "9:00 AM – 7:00 PM" },
+        { day: "Saturday", time: "9:00 AM – 5:00 PM" },
+        { day: "Sunday", time: "Closed" },
+    ],
+    contact: {
+        phone: "",
+        email: "",
+    },
+};
+
+export const finalCtaContent = {
+    eyebrow: "YOUR NEXT GREAT LOOK STARTS HERE",
+    title: "Look sharp. Feel confident. Make it Ciao.",
+    description:
+        "Good grooming starts with making time for yourself. Choose your service, find a time that suits you, and leave the rest to us.",
+    buttonLabel: "Book Your Appointment",
+};

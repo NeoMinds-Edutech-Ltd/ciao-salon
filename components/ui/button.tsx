@@ -15,9 +15,9 @@ const baseStyles =
 
 const variants: Record<ButtonVariant, string> = {
     primary:
-        "bg-brand text-white hover:bg-brand-dark",
+        "bg-brand !text-white hover:bg-brand-dark",
     secondary:
-        "bg-background-dark text-white hover:bg-foreground",
+        "bg-background-dark !text-white hover:bg-foreground",
     outline:
         "border border-brand text-brand hover:bg-brand hover:text-white",
     ghost:

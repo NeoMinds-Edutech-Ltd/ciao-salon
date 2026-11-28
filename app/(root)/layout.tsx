@@ -1,4 +1,5 @@
 
+import { Footer } from "@/components/layout/footer";
 import { Navbar } from "@/components/layout/navbar";
 
 export default function WebsiteLayout({
@@ -10,6 +11,7 @@ export default function WebsiteLayout({
         <>
             <Navbar />
             {children}
+            <Footer />
         </>
     );
 }
