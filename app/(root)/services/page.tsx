@@ -12,6 +12,7 @@ import { SectionHeading } from "@/components/shared/section-heading";
 import { ServiceExplorer } from "@/components/services/service-explorer";
 import { getServiceCatalog } from "@/lib/services/service-data";
 import { Suspense } from "react";
+import { ServicesPageSkeleton } from "@/components/skeletons/page-skeletons";
 
 export const metadata: Metadata = {
     title: "Our Services | Ciao Salon",
@@ -23,7 +24,7 @@ export const instant = false;
 
 export default function ServicesPage() {
     return (
-        <Suspense fallback={<div>Loading service...</div>}>
+        <Suspense fallback={<ServicesPageSkeleton />}>
             <ServicesContent />
         </Suspense>
     );

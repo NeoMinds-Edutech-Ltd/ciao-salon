@@ -15,6 +15,7 @@ import { Reveal } from "@/components/shared/reveal";
 import { ButtonLink } from "@/components/ui/button";
 import { getPublicServiceBySlug } from "@/lib/booking/service";
 import { Suspense } from "react";
+import { ServiceDetailSkeleton } from "@/components/skeletons/page-skeletons";
 
 type PageProps = {
     searchParams: Promise<{
@@ -49,7 +50,7 @@ export default function BookServicePage({
     searchParams: Promise<{ service?: string }>;
 }) {
     return (
-        <Suspense fallback={<div>Loading service...</div>}>
+        <Suspense fallback={<ServiceDetailSkeleton />}>
             <BookServiceContent searchParams={searchParams} />
         </Suspense>
     );

@@ -5,6 +5,7 @@ import { Container } from "@/components/shared/container";
 import { getPublicServiceBySlug } from "@/lib/booking/service";
 import { BookingFlow } from "@/components/booking/booking-flow";
 import { Suspense } from "react";
+import { AppointmentPageSkeleton } from "@/components/skeletons/page-skeletons";
 
 type PageProps = {
     searchParams: Promise<{
@@ -25,7 +26,7 @@ export default function AppointmentPage({
     searchParams: Promise<{ service?: string }>;
 }) {
     return (
-        <Suspense fallback={<div>Loading service...</div>}>
+        <Suspense fallback={<AppointmentPageSkeleton />}>
             <AppointmentContent searchParams={searchParams} />
         </Suspense>
     );
