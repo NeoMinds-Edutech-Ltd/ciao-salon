@@ -143,13 +143,13 @@ export async function getAvailableSlots(input: {
     date: string;
     barberId?: string;
 }): Promise<AvailabilityResult> {
-    const timezone = "America/Chicago";
-
+    
     const settings = await prisma.businessSettings.findUnique({
         where: {
             id: "default",
         },
     });
+    const timezone = settings?.timezone ?? "America/Chicago";
 
     if (!settings || !settings.bookingEnabled) {
         throw new Error("BOOKING_DISABLED");

@@ -4,7 +4,7 @@ import { getAvailableSlots } from "@/lib/booking/availability";
 import { validateAvailabilityQuery } from "@/lib/booking/validation";
 import { getBookingErrorMessage } from "@/lib/booking/errors";
 
-export const runtime = "nodejs";
+// export const runtime = "nodejs";
 
 export async function GET(request: NextRequest) {
     const validation = validateAvailabilityQuery(

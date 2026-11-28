@@ -7,21 +7,38 @@ import { getAvailableSlots } from "@/lib/booking/availability";
 import { validateAppointmentInput } from "@/lib/booking/validation";
 import { getBookingErrorMessage } from "@/lib/booking/errors";
 
-export const runtime = "nodejs";
+// export const runtime = "nodejs";
 
 function generateBookingReference() {
     return `CIAO-${randomBytes(4).toString("hex").toUpperCase()}`;
 }
 
 function isOverlapConflict(error: unknown): boolean {
-    if (!(error instanceof Error)) {
+    if (!error || typeof error !== "object") {
         return false;
     }
 
+    const value = error as {
+        code?: string;
+        message?: string;
+        meta?: unknown;
+        cause?: unknown;
+    };
+
+    const details = [
+        value.code,
+        value.message,
+        JSON.stringify(value.meta ?? {}),
+        JSON.stringify(value.cause ?? {}),
+    ]
+        .filter(Boolean)
+        .join(" ")
+        .toLowerCase();
+
     return (
-        error.message.includes("23P01") ||
-        error.message.includes("appointments_no_overlapping_bookings") ||
-        error.message.includes("exclusion constraint")
+        details.includes("23p01") ||
+        details.includes("appointments_no_overlapping_bookings") ||
+        details.includes("exclusion constraint")
     );
 }
 
@@ -143,7 +160,8 @@ export async function POST(request: NextRequest) {
                         // values, so reject if an administrator changed them.
                         if (
                             service.durationMinutes !==
-                            availability.service.durationMinutes
+                            availability.service.durationMinutes || 
+                            Number(service.price) !== availability.service.price
                         ) {
                             throw new Error("SERVICE_CHANGED");
                         }

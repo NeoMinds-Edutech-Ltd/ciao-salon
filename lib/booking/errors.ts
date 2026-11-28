@@ -25,6 +25,19 @@ export function getBookingErrorMessage(error: unknown): {
                 message: "Some of the selected booking information is invalid.",
             };
         }
+
+        if (
+            error.code === "P2004" &&
+            JSON.stringify(error.meta ?? {})
+                .toLowerCase()
+                .includes("appointments_no_overlapping_bookings")
+        ) {
+            return {
+                status: 409,
+                message:
+                    "That appointment time has just been booked. Please select another available time.",
+            };
+        }
     }
 
     const message =

@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 
 import { prisma } from "@/lib/prisma";
 
-export const runtime = "nodejs";
+// export const runtime = "nodejs";
 
 type RouteContext = {
     params: Promise<{
