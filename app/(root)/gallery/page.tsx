@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function GalleryPage() {
     return (
-        <main className="bg-[#F8F5F0]">
+        <main className="bg-background">
             {/* Page introduction */}
             <section className="border-b border-[#E7E0D7] pb-14 pt-20 sm:pb-16 sm:pt-28 lg:pt-32">
                 <Container>

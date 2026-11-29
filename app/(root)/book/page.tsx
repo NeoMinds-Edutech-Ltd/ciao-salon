@@ -80,7 +80,7 @@ async function BookServiceContent({
     const duration = `${service.durationMinutes} min`;
 
     return (
-        <main className="bg-[#F8F5F0]">
+        <main className="bg-background">
             <section className="pb-20 pt-32 md:pb-28 md:pt-40">
                 <Container>
                     <Reveal>

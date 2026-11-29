@@ -21,7 +21,7 @@ export function TestimonialsSection() {
                 <Stagger className="grid gap-5 md:grid-cols-3">
                     {testimonialsContent.testimonials.map((testimonial) => (
                         <StaggerItem key={testimonial.id}>
-                            <article className="flex h-full flex-col border border-[#E7E0D7] bg-[#F8F5F0] p-7 transition-colors duration-300 hover:border-brand/40 sm:p-8">
+                            <article className="flex h-full flex-col border border-[#E7E0D7] bg-background p-7 transition-colors duration-300 hover:border-brand/40 sm:p-8">
                                 <div className="mb-7 flex items-center justify-between">
                                     <div className="flex items-center gap-1 text-brand-light">
                                         {Array.from({ length: 5 }).map((_, index) => (

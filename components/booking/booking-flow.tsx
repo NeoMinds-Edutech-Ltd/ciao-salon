@@ -608,7 +608,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                     Checking available appointments...
                                 </div>
                             ) : slots.length === 0 ? (
-                                <div className="mt-7 border border-[#E7E0D7] bg-[#F8F5F0] p-6">
+                                <div className="mt-7 border border-[#E7E0D7] bg-background p-6">
                                     <CalendarDays size={24} className="text-brand" />
                                     <p className="mt-4 font-semibold text-[#252220]">
                                         No available times for this date.
@@ -824,7 +824,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                 Keep your booking reference for future enquiries.
                             </p>
 
-                            <div className="mx-auto mt-8 max-w-sm border border-[#E7E0D7] bg-[#F8F5F0] p-6">
+                            <div className="mx-auto mt-8 max-w-sm border border-[#E7E0D7] bg-background p-6">
                                 <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#77716B]">
                                     Booking reference
                                 </p>

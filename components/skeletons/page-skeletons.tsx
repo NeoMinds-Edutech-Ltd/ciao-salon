@@ -78,7 +78,7 @@ export function ServicesPageSkeleton() {
     return (
         <main aria-busy="true" aria-label="Loading services">
             {/* Hero */}
-            <section className="border-b border-[#E7E0D7] bg-[#F8F5F0]">
+            <section className="border-b border-[#E7E0D7] bg-background">
                 <Container>
                     <div className="py-20 sm:py-28 lg:py-36">
                         <SkeletonBlock className="mb-7 h-4 w-28" />
@@ -208,7 +208,7 @@ export function AppointmentPageSkeleton() {
                         </div>
 
                         {/* Booking summary */}
-                        <aside className="rounded-sm border border-[#E7E0D7] bg-[#F8F5F0] p-6">
+                        <aside className="rounded-sm border border-[#E7E0D7] bg-background p-6">
                             <SkeletonBlock className="mb-7 h-5 w-36" />
 
                             <SkeletonBlock className="mb-3 aspect-[16/9] w-full" />

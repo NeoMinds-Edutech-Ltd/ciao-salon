@@ -73,7 +73,7 @@ const experiencePoints = [
 
 export default function AboutPage() {
     return (
-        <main className="overflow-hidden bg-[#F8F5F0]">
+        <main className="overflow-hidden bg-background">
             {/* Hero */}
             <section className="relative flex min-h-[540px] items-end bg-[#211D1B] py-24 text-white sm:min-h-[620px] sm:py-28 lg:min-h-[700px]">
                 <div className="absolute inset-0">

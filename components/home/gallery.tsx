@@ -9,7 +9,7 @@ import { SectionHeading } from "@/components/shared/section-heading";
 
 export function GallerySection() {
     return (
-        <section id="gallery" className="section-spacing bg-[#F8F5F0]">
+        <section id="gallery" className="section-spacing bg-background">
             <Container>
                 <div className="mb-12 flex flex-col gap-6 md:mb-14 md:flex-row md:items-end md:justify-between">
                     <div className="max-w-2xl">

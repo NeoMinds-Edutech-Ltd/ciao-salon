@@ -48,7 +48,7 @@ async function AppointmentContent({
     }
 
     return (
-        <main className="min-h-screen bg-[#F8F5F0] pb-20 pt-32 md:pt-40">
+        <main className="min-h-screen bg-background pb-20 pt-32 md:pt-40">
             <Container>
                 <BookingFlow service={service} />
             </Container>

@@ -39,7 +39,7 @@ export default function ContactPage() {
     )}&output=embed`;
 
     return (
-        <main className="overflow-hidden bg-[#F8F5F0]">
+        <main className="overflow-hidden bg-background">
             {/* Hero */}
             <section className="bg-[#211D1B] py-24 text-white sm:py-28 lg:py-32">
                 <Container>

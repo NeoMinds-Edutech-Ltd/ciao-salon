@@ -63,7 +63,7 @@ export function VisitSection() {
                     <Reveal direction="right">
                         <div className="h-full border border-[#E0D8CD] bg-white p-7 sm:p-10">
                             <div className="mb-8 flex items-center gap-3">
-                                <div className="flex size-11 items-center justify-center bg-[#F8F5F0] text-brand">
+                                <div className="flex size-11 items-center justify-center bg-background text-brand">
                                     <Clock3 size={20} strokeWidth={1.5} />
                                 </div>
 
