@@ -21,7 +21,7 @@ export function TestimonialsSection() {
                 <Stagger className="grid gap-5 md:grid-cols-3">
                     {testimonialsContent.testimonials.map((testimonial) => (
                         <StaggerItem key={testimonial.id}>
-                            <article className="flex h-full flex-col border border-[#E7E0D7] bg-background p-7 transition-colors duration-300 hover:border-brand/40 sm:p-8">
+                            <article className="flex h-full flex-col border border-border bg-background p-7 transition-colors duration-300 hover:border-brand/40 sm:p-8">
                                 <div className="mb-7 flex items-center justify-between">
                                     <div className="flex items-center gap-1 text-brand-light">
                                         {Array.from({ length: 5 }).map((_, index) => (
@@ -41,15 +41,15 @@ export function TestimonialsSection() {
                                     />
                                 </div>
 
-                                <blockquote className="flex-1 font-[var(--font-playfair)] text-lg leading-relaxed text-[#252220] sm:text-xl">
+                                <blockquote className="flex-1 font-[var(--font-playfair)] text-lg leading-relaxed text-foreground sm:text-xl">
                                     “{testimonial.quote}”
                                 </blockquote>
 
-                                <div className="mt-8 border-t border-[#E7E0D7] pt-5">
-                                    <p className="text-sm font-semibold text-[#252220]">
+                                <div className="mt-8 border-t border-border pt-5">
+                                    <p className="text-sm font-semibold text-foreground">
                                         {testimonial.name}
                                     </p>
-                                    <p className="mt-1 text-xs tracking-wide text-[#77716B]">
+                                    <p className="mt-1 text-xs tracking-wide text-muted">
                                         {testimonial.service}
                                     </p>
                                 </div>

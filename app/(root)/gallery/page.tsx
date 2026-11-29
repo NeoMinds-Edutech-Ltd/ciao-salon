@@ -18,7 +18,7 @@ export default function GalleryPage() {
     return (
         <main className="bg-background">
             {/* Page introduction */}
-            <section className="border-b border-[#E7E0D7] pb-14 pt-20 sm:pb-16 sm:pt-28 lg:pt-32">
+            <section className="border-b border-border pb-14 pt-20 sm:pb-16 sm:pt-28 lg:pt-32">
                 <Container>
                     <div className="grid items-end gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:gap-16">
                         <div>
@@ -29,7 +29,7 @@ export default function GalleryPage() {
                             </Reveal>
 
                             <Reveal delay={0.08}>
-                                <h1 className="max-w-3xl font-[var(--font-playfair)] text-5xl leading-[1.08] tracking-tight text-[#252220] sm:text-6xl lg:text-7xl">
+                                <h1 className="max-w-3xl font-[var(--font-playfair)] text-5xl leading-[1.08] tracking-tight text-foreground sm:text-6xl lg:text-7xl">
                                     The craft.
                                     <br />
                                     <span className="italic text-brand">
@@ -43,7 +43,7 @@ export default function GalleryPage() {
 
                         <Reveal direction="up" delay={0.15}>
                             <div className="max-w-lg lg:ml-auto">
-                                <p className="text-sm leading-8 text-[#77716B] sm:text-base">
+                                <p className="text-sm leading-8 text-muted sm:text-base">
                                     Great barbering is a combination of skill,
                                     creativity, and attention to detail. Explore
                                     the work, the process, and the atmosphere
@@ -72,15 +72,15 @@ export default function GalleryPage() {
                 className="section-spacing scroll-mt-20"
             >
                 <Container>
-                    <div className="mb-10 flex flex-col gap-4 border-b border-[#E7E0D7] pb-7 sm:flex-row sm:items-end sm:justify-between">
+                    <div className="mb-10 flex flex-col gap-4 border-b border-border pb-7 sm:flex-row sm:items-end sm:justify-between">
                         <div>
                             <p className="eyebrow mb-3">A VISUAL JOURNEY</p>
-                            <h2 className="font-[var(--font-playfair)] text-3xl text-[#252220] sm:text-4xl">
+                            <h2 className="font-[var(--font-playfair)] text-3xl text-foreground sm:text-4xl">
                                 A closer look at our work.
                             </h2>
                         </div>
 
-                        <p className="max-w-sm text-sm leading-6 text-[#77716B]">
+                        <p className="max-w-sm text-sm leading-6 text-muted">
                             Browse the collection by category. Select any image
                             to view it in more detail.
                         </p>
@@ -94,7 +94,7 @@ export default function GalleryPage() {
             </section>
 
             {/* Closing CTA */}
-            <section className="border-t border-[#E7E0D7] bg-[#F0EBE3] py-16 sm:py-20">
+            <section className="border-t border-border bg-background-soft py-16 sm:py-20">
                 <Container>
                     <div className="flex flex-col gap-7 md:flex-row md:items-center md:justify-between">
                         <div className="max-w-2xl">

@@ -86,7 +86,7 @@ async function BookServiceContent({
                     <Reveal>
                         <Link
                             href="/services"
-                            className="mb-10 inline-flex items-center gap-2 text-sm font-medium text-[#77716B] transition-colors hover:text-brand"
+                            className="mb-10 inline-flex items-center gap-2 text-sm font-medium text-muted transition-colors hover:text-brand"
                         >
                             <ArrowLeft size={16} />
                             Back to services
@@ -95,7 +95,7 @@ async function BookServiceContent({
 
                     <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
                         <Reveal>
-                            <div className="relative aspect-[4/3] overflow-hidden bg-[#F0EBE3]">
+                            <div className="relative aspect-[4/3] overflow-hidden bg-background-soft">
                                 {service.image ? (
                                     <Image
                                         src={service.image}
@@ -111,7 +111,7 @@ async function BookServiceContent({
                                         <Scissors
                                             size={56}
                                             strokeWidth={1}
-                                            className="text-[#A49D95]"
+                                            className="text-muted-light"
                                         />
                                     </div>
                                 )}
@@ -125,31 +125,31 @@ async function BookServiceContent({
                                     {service.category.name}
                                 </span>
 
-                                <h1 className="font-[var(--font-playfair)] text-4xl leading-tight text-[#252220] md:text-5xl lg:text-6xl">
+                                <h1 className="font-[var(--font-playfair)] text-4xl leading-tight text-foreground md:text-5xl lg:text-6xl">
                                     {service.name}
                                 </h1>
 
-                                <p className="mt-6 text-base leading-8 text-[#77716B] md:text-lg">
+                                <p className="mt-6 text-base leading-8 text-muted md:text-lg">
                                     {service.description}
                                 </p>
 
-                                <div className="mt-9 flex flex-wrap items-center gap-8 border-y border-[#E7E0D7] py-6">
+                                <div className="mt-9 flex flex-wrap items-center gap-8 border-y border-border py-6">
                                     <div>
-                                        <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#A49D95]">
+                                        <p className="text-xs font-medium uppercase tracking-[0.16em] text-muted-light">
                                             Price
                                         </p>
-                                        <p className="mt-2 text-2xl font-semibold text-[#252220]">
+                                        <p className="mt-2 text-2xl font-semibold text-foreground">
                                             {formattedPrice}
                                         </p>
                                     </div>
 
-                                    <div className="h-10 w-px bg-[#E7E0D7]" />
+                                    <div className="h-10 w-px bg-border" />
 
                                     <div>
-                                        <p className="text-xs font-medium uppercase tracking-[0.16em] text-[#A49D95]">
+                                        <p className="text-xs font-medium uppercase tracking-[0.16em] text-muted-light">
                                             Duration
                                         </p>
-                                        <p className="mt-2 flex items-center gap-2 text-lg font-semibold text-[#252220]">
+                                        <p className="mt-2 flex items-center gap-2 text-lg font-semibold text-foreground">
                                             <Clock3 size={17} className="text-brand" />
                                             {duration}
                                         </p>
@@ -167,7 +167,7 @@ async function BookServiceContent({
                                         <ArrowRight size={17} />
                                     </ButtonLink>
 
-                                    <p className="flex items-center gap-2 text-xs text-[#77716B]">
+                                    <p className="flex items-center gap-2 text-xs text-muted">
                                         <Check size={14} className="text-brand" />
                                         Select your preferred barber and appointment time next.
                                     </p>

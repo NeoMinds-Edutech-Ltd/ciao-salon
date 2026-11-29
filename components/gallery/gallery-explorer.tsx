@@ -97,7 +97,7 @@ export function GalleryExplorer({
     return (
         <>
             {/* Category filters */}
-            <div className="mb-9 border-b border-[#E7E0D7] pb-5">
+            <div className="mb-9 border-b border-border pb-5">
                 <div
                     className="flex gap-2 overflow-x-auto pb-2"
                     aria-label="Filter gallery by category"
@@ -113,7 +113,7 @@ export function GalleryExplorer({
                                 onClick={() => setActiveCategory(category.value)}
                                 className={`shrink-0 border px-4 py-3 text-xs font-semibold transition-colors duration-200 sm:px-5 ${isActive
                                         ? "border-brand bg-brand text-white"
-                                        : "border-[#E7E0D7] bg-white text-[#77716B] hover:border-brand/50 hover:text-brand"
+                                        : "border-border bg-white text-muted hover:border-brand/50 hover:text-brand"
                                     }`}
                             >
                                 {category.label}
@@ -125,9 +125,9 @@ export function GalleryExplorer({
 
             {/* Results */}
             <div className="mb-7 flex items-center justify-between gap-4">
-                <p className="text-sm text-[#77716B]" aria-live="polite">
+                <p className="text-sm text-muted" aria-live="polite">
                     Showing{" "}
-                    <span className="font-semibold text-[#252220]">
+                    <span className="font-semibold text-foreground">
                         {filteredImages.length}
                     </span>{" "}
                     {filteredImages.length === 1 ? "image" : "images"}
@@ -167,7 +167,7 @@ export function GalleryExplorer({
                                 type="button"
                                 onClick={() => setSelectedImage(image)}
                                 aria-label={`View image: ${image.title}`}
-                                className={`group relative block w-full overflow-hidden bg-[#F0EBE3] text-left ${index === 0 && activeCategory === "All"
+                                className={`group relative block w-full overflow-hidden bg-background-soft text-left ${index === 0 && activeCategory === "All"
                                         ? "aspect-[4/3] sm:aspect-[5/4] lg:aspect-[1.2/1]"
                                         : "aspect-[4/5]"
                                     }`}
@@ -198,7 +198,7 @@ export function GalleryExplorer({
                                         </h2>
                                     </div>
 
-                                    <span className="flex size-8 shrink-0 items-center justify-center rounded-full border border-white/60 transition-colors duration-300 group-hover:bg-white group-hover:text-[#252220] sm:size-10">
+                                    <span className="flex size-8 shrink-0 items-center justify-center rounded-full border border-white/60 transition-colors duration-300 group-hover:bg-white group-hover:text-foreground sm:size-10">
                                         <ArrowUpRight size={17} />
                                     </span>
                                 </div>
@@ -207,11 +207,11 @@ export function GalleryExplorer({
                     ))}
                 </motion.div>
             ) : (
-                <div className="border border-dashed border-[#E7E0D7] px-6 py-16 text-center">
-                    <p className="font-[var(--font-playfair)] text-2xl text-[#252220]">
+                <div className="border border-dashed border-border px-6 py-16 text-center">
+                    <p className="font-[var(--font-playfair)] text-2xl text-foreground">
                         Nothing to show just yet.
                     </p>
-                    <p className="mt-2 text-sm text-[#77716B]">
+                    <p className="mt-2 text-sm text-muted">
                         Explore another category to see more of our work.
                     </p>
                 </div>
@@ -251,7 +251,7 @@ export function GalleryExplorer({
                             className="relative w-full max-w-5xl"
                             onClick={(event) => event.stopPropagation()}
                         >
-                            <div className="relative aspect-[4/5] max-h-[75vh] overflow-hidden bg-[#252220] sm:aspect-[16/10]">
+                            <div className="relative aspect-[4/5] max-h-[75vh] overflow-hidden bg-foreground sm:aspect-[16/10]">
                                 <Image
                                     src={selectedImage.src}
                                     alt={selectedImage.alt}
@@ -277,7 +277,7 @@ export function GalleryExplorer({
                                     type="button"
                                     onClick={() => setSelectedImage(null)}
                                     aria-label="Close image viewer"
-                                    className="flex size-11 shrink-0 items-center justify-center border border-white/30 text-white transition-colors hover:bg-white hover:text-[#252220]"
+                                    className="flex size-11 shrink-0 items-center justify-center border border-white/30 text-white transition-colors hover:bg-white hover:text-foreground"
                                 >
                                     <X size={20} />
                                 </button>

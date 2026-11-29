@@ -11,7 +11,7 @@ type BarberCardProps = {
 export function BarberCard({ barber }: BarberCardProps) {
     return (
         <article className="group flex h-full flex-col">
-            <div className="relative aspect-[4/5] overflow-hidden bg-[#F0EBE3]">
+            <div className="relative aspect-[4/5] overflow-hidden bg-background-soft">
                 <Image
                     src={barber.image}
                     alt={barber.imageAlt}
@@ -33,23 +33,23 @@ export function BarberCard({ barber }: BarberCardProps) {
             <div className="flex flex-1 flex-col pt-6">
                 <div className="flex flex-wrap items-start justify-between gap-3">
                     <div>
-                        <h2 className="font-[var(--font-playfair)] text-2xl text-[#252220] transition-colors duration-300 group-hover:text-brand sm:text-3xl">
+                        <h2 className="font-[var(--font-playfair)] text-2xl text-foreground transition-colors duration-300 group-hover:text-brand sm:text-3xl">
                             {barber.name}
                         </h2>
 
-                        <p className="mt-1 text-xs font-medium tracking-wide text-[#77716B]">
+                        <p className="mt-1 text-xs font-medium tracking-wide text-muted">
                             {barber.title}
                         </p>
                     </div>
 
                     {typeof barber.yearsOfExperience === "number" && (
-                        <p className="shrink-0 pt-2 text-xs text-[#77716B]">
+                        <p className="shrink-0 pt-2 text-xs text-muted">
                             {barber.yearsOfExperience}+ years
                         </p>
                     )}
                 </div>
 
-                <p className="mt-4 text-sm leading-7 text-[#77716B]">
+                <p className="mt-4 text-sm leading-7 text-muted">
                     {barber.biography}
                 </p>
 
@@ -62,7 +62,7 @@ export function BarberCard({ barber }: BarberCardProps) {
                         {barber.specialties.map((specialty) => (
                             <span
                                 key={specialty}
-                                className="border border-[#E7E0D7] px-3 py-2 text-[11px] text-[#77716B]"
+                                className="border border-border px-3 py-2 text-[11px] text-muted"
                             >
                                 {specialty}
                             </span>

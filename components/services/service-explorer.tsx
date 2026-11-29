@@ -40,9 +40,9 @@ function formatDuration(minutes: number) {
 
 function ServiceCard({ service }: { service: Service }) {
     return (
-        <article className="group flex h-full flex-col overflow-hidden border border-[#E7E0D7] bg-white transition-colors duration-300 hover:border-brand/40">
+        <article className="group flex h-full flex-col overflow-hidden border border-border bg-white transition-colors duration-300 hover:border-brand/40">
             {/* Service image */}
-            <div className="relative aspect-[5/3] overflow-hidden bg-[#F0EBE3]">
+            <div className="relative aspect-[5/3] overflow-hidden bg-background-soft">
                 {service.image ? (
                     <Image
                         src={service.image}
@@ -80,7 +80,7 @@ function ServiceCard({ service }: { service: Service }) {
             {/* Service details */}
             <div className="flex flex-1 flex-col p-5 sm:p-6">
                 <div className="flex items-start justify-between gap-4">
-                    <h3 className="font-[var(--font-playfair)] text-2xl leading-tight text-[#252220] transition-colors duration-300 group-hover:text-brand">
+                    <h3 className="font-[var(--font-playfair)] text-2xl leading-tight text-foreground transition-colors duration-300 group-hover:text-brand">
                         {service.name}
                     </h3>
 
@@ -89,11 +89,11 @@ function ServiceCard({ service }: { service: Service }) {
                     </p>
                 </div>
 
-                <p className="mt-3 flex-1 text-sm leading-7 text-[#77716B]">
+                <p className="mt-3 flex-1 text-sm leading-7 text-muted">
                     {service.description || "Contact us for more information about this service."}
                 </p>
 
-                <div className="mt-6 flex items-center gap-2 border-t border-[#E7E0D7] pt-5 text-xs font-medium text-[#77716B]">
+                <div className="mt-6 flex items-center gap-2 border-t border-border pt-5 text-xs font-medium text-muted">
                     <Clock3 size={15} strokeWidth={1.6} />
                     <span>{formatDuration(service.durationMinutes)}</span>
                 </div>
@@ -184,7 +184,7 @@ export function ServiceExplorer({
             aria-label="Our grooming services"
         >
             {/* Category filters */}
-            <div className="mb-8 border-b border-[#E7E0D7] pb-5">
+            <div className="mb-8 border-b border-border pb-5">
                 <div
                     className="flex gap-2 overflow-x-auto pb-2"
                     aria-label="Filter services by category"
@@ -203,7 +203,7 @@ export function ServiceExplorer({
                                 }
                                 className={`shrink-0 border px-4 py-3 text-xs font-semibold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 sm:px-5 ${isActive
                                         ? "border-brand bg-brand text-white"
-                                        : "border-[#E7E0D7] bg-white text-[#77716B] hover:border-brand/50 hover:text-brand"
+                                        : "border-border bg-white text-muted hover:border-brand/50 hover:text-brand"
                                     }`}
                             >
                                 {category.label}
@@ -216,12 +216,12 @@ export function ServiceExplorer({
             {/* Result count */}
             <div className="mb-7 flex items-center justify-between gap-4">
                 <p
-                    className="text-sm text-[#77716B]"
+                    className="text-sm text-muted"
                     aria-live="polite"
                     aria-atomic="true"
                 >
                     Showing{" "}
-                    <span className="font-semibold text-[#252220]">
+                    <span className="font-semibold text-foreground">
                         {filteredServices.length}
                     </span>{" "}
                     {filteredServices.length === 1
@@ -231,7 +231,7 @@ export function ServiceExplorer({
                         <>
                             {" "}
                             in{" "}
-                            <span className="font-semibold text-[#252220]">
+                            <span className="font-semibold text-foreground">
                                 {activeCategoryLabel}
                             </span>
                         </>
@@ -269,18 +269,18 @@ export function ServiceExplorer({
                     ))}
                 </motion.div>
             ) : (
-                <div className="border border-dashed border-[#E7E0D7] px-6 py-16 text-center">
+                <div className="border border-dashed border-border px-6 py-16 text-center">
                     <Scissors
                         size={30}
                         strokeWidth={1.2}
                         className="mx-auto mb-4 text-brand-light"
                     />
 
-                    <h3 className="font-[var(--font-playfair)] text-2xl text-[#252220]">
+                    <h3 className="font-[var(--font-playfair)] text-2xl text-foreground">
                         No services found
                     </h3>
 
-                    <p className="mt-2 text-sm text-[#77716B]">
+                    <p className="mt-2 text-sm text-muted">
                         Try selecting another category to explore our services.
                     </p>
 
@@ -341,9 +341,9 @@ export function ServiceExplorer({
 
 // function ServiceCard({ service }: { service: Service }) {
 //     return (
-//         <article className="group flex h-full flex-col overflow-hidden border border-[#E7E0D7] bg-white transition-colors duration-300 hover:border-brand/40">
+//         <article className="group flex h-full flex-col overflow-hidden border border-border bg-white transition-colors duration-300 hover:border-brand/40">
 //             {/* Image */}
-//             <div className="relative aspect-[5/3] overflow-hidden bg-[#F0EBE3]">
+//             <div className="relative aspect-[5/3] overflow-hidden bg-background-soft">
 //                 {service.image ? (
 //                     <Image
 //                         src={service.image}
@@ -378,7 +378,7 @@ export function ServiceExplorer({
 //             {/* Details */}
 //             <div className="flex flex-1 flex-col p-5 sm:p-6">
 //                 <div className="flex items-start justify-between gap-4">
-//                     <h3 className="font-[var(--font-playfair)] text-2xl leading-tight text-[#252220] transition-colors duration-300 group-hover:text-brand">
+//                     <h3 className="font-[var(--font-playfair)] text-2xl leading-tight text-foreground transition-colors duration-300 group-hover:text-brand">
 //                         {service.name}
 //                     </h3>
 
@@ -387,11 +387,11 @@ export function ServiceExplorer({
 //                     </p>
 //                 </div>
 
-//                 <p className="mt-3 flex-1 text-sm leading-7 text-[#77716B]">
+//                 <p className="mt-3 flex-1 text-sm leading-7 text-muted">
 //                     {service.description}
 //                 </p>
 
-//                 <div className="mt-6 flex items-center gap-2 border-t border-[#E7E0D7] pt-5 text-xs font-medium text-[#77716B]">
+//                 <div className="mt-6 flex items-center gap-2 border-t border-border pt-5 text-xs font-medium text-muted">
 //                     <Clock3 size={15} strokeWidth={1.6} />
 //                     <span>{formatDuration(service.durationMinutes)}</span>
 //                 </div>
@@ -466,7 +466,7 @@ export function ServiceExplorer({
 //     return (
 //         <section id="service-list" className="scroll-mt-28">
 //             {/* Category filters */}
-//             <div className="mb-8 border-b border-[#E7E0D7] pb-5">
+//             <div className="mb-8 border-b border-border pb-5">
 //                 <div
 //                     className="flex gap-2 overflow-x-auto pb-2"
 //                     aria-label="Filter services by category"
@@ -482,7 +482,7 @@ export function ServiceExplorer({
 //                                 onClick={() => setActiveCategory(category.value)}
 //                                 className={`shrink-0 border px-4 py-3 text-xs font-semibold transition-colors duration-200 sm:px-5 ${isActive
 //                                         ? "border-brand bg-brand text-white"
-//                                         : "border-[#E7E0D7] bg-white text-[#77716B] hover:border-brand/50 hover:text-brand"
+//                                         : "border-border bg-white text-muted hover:border-brand/50 hover:text-brand"
 //                                     }`}
 //                             >
 //                                 {category.label}
@@ -494,9 +494,9 @@ export function ServiceExplorer({
 
 //             {/* Result count */}
 //             <div className="mb-7 flex items-center justify-between gap-4">
-//                 <p className="text-sm text-[#77716B]" aria-live="polite">
+//                 <p className="text-sm text-muted" aria-live="polite">
 //                     Showing{" "}
-//                     <span className="font-semibold text-[#252220]">
+//                     <span className="font-semibold text-foreground">
 //                         {filteredServices.length}
 //                     </span>{" "}
 //                     {filteredServices.length === 1 ? "service" : "services"}
@@ -504,7 +504,7 @@ export function ServiceExplorer({
 //                         <>
 //                             {" "}
 //                             in{" "}
-//                             <span className="font-semibold text-[#252220]">
+//                             <span className="font-semibold text-foreground">
 //                                 {activeCategory}
 //                             </span>
 //                         </>
@@ -538,16 +538,16 @@ export function ServiceExplorer({
 //             </motion.div>
 
 //             {filteredServices.length === 0 && (
-//                 <div className="border border-dashed border-[#E7E0D7] px-6 py-16 text-center">
+//                 <div className="border border-dashed border-border px-6 py-16 text-center">
 //                     <Scissors
 //                         size={30}
 //                         strokeWidth={1.2}
 //                         className="mx-auto mb-4 text-brand-light"
 //                     />
-//                     <h3 className="font-[var(--font-playfair)] text-2xl text-[#252220]">
+//                     <h3 className="font-[var(--font-playfair)] text-2xl text-foreground">
 //                         No services found
 //                     </h3>
-//                     <p className="mt-2 text-sm text-[#77716B]">
+//                     <p className="mt-2 text-sm text-muted">
 //                         Try selecting another category to explore our services.
 //                     </p>
 //                 </div>

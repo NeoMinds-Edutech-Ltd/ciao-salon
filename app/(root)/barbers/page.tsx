@@ -19,7 +19,7 @@ export default function BarbersPage() {
     return (
         <main className="bg-background">
             {/* Page introduction */}
-            <section className="border-b border-[#E7E0D7] pb-14 pt-20 sm:pb-16 sm:pt-28 lg:pt-32">
+            <section className="border-b border-border pb-14 pt-20 sm:pb-16 sm:pt-28 lg:pt-32">
                 <Container>
                     <div className="grid items-end gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:gap-16">
                         <div>
@@ -28,7 +28,7 @@ export default function BarbersPage() {
                             </Reveal>
 
                             <Reveal delay={0.08}>
-                                <h1 className="max-w-3xl font-[var(--font-playfair)] text-5xl leading-[1.08] tracking-tight text-[#252220] sm:text-6xl lg:text-7xl">
+                                <h1 className="max-w-3xl font-[var(--font-playfair)] text-5xl leading-[1.08] tracking-tight text-foreground sm:text-6xl lg:text-7xl">
                                     Good hands.
                                     <br />
                                     <span className="italic text-brand">
@@ -40,7 +40,7 @@ export default function BarbersPage() {
 
                         <Reveal direction="up" delay={0.15}>
                             <div className="max-w-lg lg:ml-auto">
-                                <p className="text-sm leading-8 text-[#77716B] sm:text-base">
+                                <p className="text-sm leading-8 text-muted sm:text-base">
                                     Behind every great grooming experience is someone who
                                     understands the craft. Get to know the professionals
                                     who bring skill, care, and attention to detail to
@@ -88,7 +88,7 @@ export default function BarbersPage() {
             </section>
 
             {/* Closing CTA */}
-            <section className="border-t border-[#E7E0D7] bg-[#F0EBE3] py-16 sm:py-20">
+            <section className="border-t border-border bg-background-soft py-16 sm:py-20">
                 <Container>
                     <div className="flex flex-col gap-7 md:flex-row md:items-center md:justify-between">
                         <div className="max-w-2xl">

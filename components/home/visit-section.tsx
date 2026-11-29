@@ -13,7 +13,7 @@ import { SectionHeading } from "@/components/shared/section-heading";
 
 export function VisitSection() {
     return (
-        <section id="visit" className="section-spacing bg-[#F0EBE3]">
+        <section id="visit" className="section-spacing bg-background-soft">
             <Container>
                 <div className="mb-12 max-w-2xl md:mb-14">
                     <SectionHeading
@@ -26,7 +26,7 @@ export function VisitSection() {
 
                 <div className="grid gap-5 lg:grid-cols-[1.05fr_0.95fr]">
                     <Reveal direction="left">
-                        <div className="flex h-full min-h-[320px] flex-col justify-between bg-[#211D1B] p-7 text-white sm:p-10">
+                        <div className="flex h-full min-h-[320px] flex-col justify-between bg-background-dark p-7 text-white sm:p-10">
                             <div>
                                 <div className="mb-7 flex size-12 items-center justify-center border border-white/20 text-[#D6A6A9]">
                                     <MapPin size={21} strokeWidth={1.5} />
@@ -68,29 +68,29 @@ export function VisitSection() {
                                 </div>
 
                                 <div>
-                                    <h3 className="font-[var(--font-playfair)] text-2xl text-[#252220]">
+                                    <h3 className="font-[var(--font-playfair)] text-2xl text-foreground">
                                         Opening hours
                                     </h3>
-                                    <p className="mt-1 text-xs text-[#77716B]">
+                                    <p className="mt-1 text-xs text-muted">
                                         Plan your next visit
                                     </p>
                                 </div>
                             </div>
 
-                            <div className="divide-y divide-[#E7E0D7]">
+                            <div className="divide-y divide-border">
                                 {visitContent.hours.map((item) => (
                                     <div
                                         key={item.day}
                                         className="flex items-center justify-between gap-4 py-4 first:pt-0 last:pb-0"
                                     >
-                                        <span className="text-sm font-medium text-[#252220]">
+                                        <span className="text-sm font-medium text-foreground">
                                             {item.day}
                                         </span>
 
                                         <span
                                             className={`text-right text-sm ${item.time === "Closed"
                                                 ? "text-brand-light"
-                                                    : "text-[#77716B]"
+                                                : "text-muted"
                                                 }`}
                                         >
                                             {item.time}
@@ -99,7 +99,7 @@ export function VisitSection() {
                                 ))}
                             </div>
 
-                            <div className="mt-9 border-t border-[#E7E0D7] pt-6">
+                            <div className="mt-9 border-t border-border pt-6">
                                 <Link
                                     href="/book"
                                     className="group inline-flex items-center gap-2 text-sm font-semibold text-brand transition-colors hover:text-brand-dark"

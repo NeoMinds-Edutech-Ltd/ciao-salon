@@ -41,7 +41,7 @@ export default function ContactPage() {
     return (
         <main className="overflow-hidden bg-background">
             {/* Hero */}
-            <section className="bg-[#211D1B] py-24 text-white sm:py-28 lg:py-32">
+            <section className="bg-background-dark py-24 text-white sm:py-28 lg:py-32">
                 <Container>
                     <Reveal>
                         <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-[#D5A9AF]">
@@ -73,11 +73,11 @@ export default function ContactPage() {
                                 Contact information
                             </p>
 
-                            <h2 className="font-[family-name:var(--font-playfair)] text-4xl leading-tight text-[#252220] sm:text-5xl">
+                            <h2 className="font-[family-name:var(--font-playfair)] text-4xl leading-tight text-foreground sm:text-5xl">
                                 Find us. Call us. Say hello.
                             </h2>
 
-                            <p className="mt-6 max-w-md text-sm leading-8 text-[#77716B]">
+                            <p className="mt-6 max-w-md text-sm leading-8 text-muted">
                                 We are based in Houston, Texas. Whether you're planning
                                 your first visit or have a question about an upcoming
                                 appointment, we're happy to help.
@@ -86,20 +86,20 @@ export default function ContactPage() {
                             <div className="mt-10 space-y-8">
                                 {/* Location */}
                                 <div className="flex gap-5">
-                                    <div className="flex size-11 shrink-0 items-center justify-center bg-[#F0EBE3] text-brand">
+                                    <div className="flex size-11 shrink-0 items-center justify-center bg-background-soft text-brand">
                                         <MapPin size={19} strokeWidth={1.6} />
                                     </div>
 
                                     <div>
-                                        <h3 className="text-sm font-semibold text-[#252220]">
+                                        <h3 className="text-sm font-semibold text-foreground">
                                             Our location
                                         </h3>
 
-                                        <p className="mt-2 text-sm leading-7 text-[#77716B]">
+                                        <p className="mt-2 text-sm leading-7 text-muted">
                                             {contact.address}
                                         </p>
 
-                                        <p className="mt-1 text-sm text-[#77716B]">
+                                        <p className="mt-1 text-sm text-muted">
                                             Houston, Texas, USA
                                         </p>
 
@@ -117,18 +117,18 @@ export default function ContactPage() {
 
                                 {/* Phone */}
                                 <div className="flex gap-5">
-                                    <div className="flex size-11 shrink-0 items-center justify-center bg-[#F0EBE3] text-brand">
+                                    <div className="flex size-11 shrink-0 items-center justify-center bg-background-soft text-brand">
                                         <Phone size={19} strokeWidth={1.6} />
                                     </div>
 
                                     <div>
-                                        <h3 className="text-sm font-semibold text-[#252220]">
+                                        <h3 className="text-sm font-semibold text-foreground">
                                             Give us a call
                                         </h3>
 
                                         <a
                                             href={`tel:${contact.phoneHref}`}
-                                            className="mt-2 block text-sm text-[#77716B] transition-colors hover:text-brand"
+                                            className="mt-2 block text-sm text-muted transition-colors hover:text-brand"
                                         >
                                             {contact.phone}
                                         </a>
@@ -137,18 +137,18 @@ export default function ContactPage() {
 
                                 {/* Email */}
                                 <div className="flex gap-5">
-                                    <div className="flex size-11 shrink-0 items-center justify-center bg-[#F0EBE3] text-brand">
+                                    <div className="flex size-11 shrink-0 items-center justify-center bg-background-soft text-brand">
                                         <Mail size={19} strokeWidth={1.6} />
                                     </div>
 
                                     <div>
-                                        <h3 className="text-sm font-semibold text-[#252220]">
+                                        <h3 className="text-sm font-semibold text-foreground">
                                             Send us an email
                                         </h3>
 
                                         <a
                                             href={`mailto:${contact.email}`}
-                                            className="mt-2 block break-all text-sm text-[#77716B] transition-colors hover:text-brand"
+                                            className="mt-2 block break-all text-sm text-muted transition-colors hover:text-brand"
                                         >
                                             {contact.email}
                                         </a>
@@ -157,7 +157,7 @@ export default function ContactPage() {
                             </div>
 
                             {/* Social links */}
-                            <div className="mt-12 border-t border-[#E7E0D7] pt-8">
+                            <div className="mt-12 border-t border-border pt-8">
                                 <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-[#514B46]">
                                     Follow along
                                 </h3>
@@ -195,11 +195,11 @@ export default function ContactPage() {
                                     Send an enquiry
                                 </p>
 
-                                <h2 className="font-[family-name:var(--font-playfair)] text-3xl text-[#252220] sm:text-4xl">
+                                <h2 className="font-[family-name:var(--font-playfair)] text-3xl text-foreground sm:text-4xl">
                                     How can we help?
                                 </h2>
 
-                                <p className="mt-4 text-sm leading-7 text-[#77716B]">
+                                <p className="mt-4 text-sm leading-7 text-muted">
                                     Fill in the details below and we'll get back to you.
                                 </p>
                             </div>
@@ -211,7 +211,7 @@ export default function ContactPage() {
             </section>
 
             {/* Opening hours */}
-            <section className="bg-[#F0EBE3] py-20 sm:py-24">
+            <section className="bg-background-soft py-20 sm:py-24">
                 <Container>
                     <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
                         <Reveal>
@@ -223,11 +223,11 @@ export default function ContactPage() {
                                 Plan your visit
                             </p>
 
-                            <h2 className="mt-4 font-[family-name:var(--font-playfair)] text-4xl leading-tight text-[#252220] sm:text-5xl">
+                            <h2 className="mt-4 font-[family-name:var(--font-playfair)] text-4xl leading-tight text-foreground sm:text-5xl">
                                 Time well spent.
                             </h2>
 
-                            <p className="mt-5 max-w-sm text-sm leading-8 text-[#77716B]">
+                            <p className="mt-5 max-w-sm text-sm leading-8 text-muted">
                                 Take a look at our opening hours before visiting. For
                                 appointments, we recommend booking ahead.
                             </p>
@@ -252,7 +252,7 @@ export default function ContactPage() {
                                         <span
                                             className={`text-sm ${item.hours.toLowerCase() === "closed"
                                                 ? "text-brand-light"
-                                                    : "text-[#77716B]"
+                                                    : "text-muted"
                                                 }`}
                                         >
                                             {item.hours}
@@ -279,11 +279,11 @@ export default function ContactPage() {
                                 Visit Ciao Salon
                             </p>
 
-                            <h2 className="font-[family-name:var(--font-playfair)] text-4xl text-[#252220] sm:text-5xl">
+                            <h2 className="font-[family-name:var(--font-playfair)] text-4xl text-foreground sm:text-5xl">
                                 Find your way to us.
                             </h2>
 
-                            <p className="mt-4 text-sm leading-7 text-[#77716B]">
+                            <p className="mt-4 text-sm leading-7 text-muted">
                                 Visit us in Houston, Texas.
                             </p>
                         </div>
@@ -300,7 +300,7 @@ export default function ContactPage() {
                     </Reveal>
 
                     <Reveal>
-                        <div className="relative aspect-[16/9] min-h-[300px] overflow-hidden bg-[#E7E0D7] sm:min-h-[420px]">
+                        <div className="relative aspect-[16/9] min-h-[300px] overflow-hidden bg-border sm:min-h-[420px]">
                             <iframe
                                 title="Ciao Salon location on Google Maps"
                                 src={mapsEmbedUrl}

@@ -75,7 +75,7 @@ export default function AboutPage() {
     return (
         <main className="overflow-hidden bg-background">
             {/* Hero */}
-            <section className="relative flex min-h-[540px] items-end bg-[#211D1B] py-24 text-white sm:min-h-[620px] sm:py-28 lg:min-h-[700px]">
+            <section className="relative flex min-h-[540px] items-end bg-background-dark py-24 text-white sm:min-h-[620px] sm:py-28 lg:min-h-[700px]">
                 <div className="absolute inset-0">
                     <Image
                         src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=2200&q=85"
@@ -86,7 +86,7 @@ export default function AboutPage() {
                         sizes="100vw"
                         className="object-cover object-center opacity-45"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#211D1B] via-[#211D1B]/55 to-[#211D1B]/20" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/55 to-background-dark/20" />
                 </div>
 
                 <Container className="relative z-10">
@@ -155,11 +155,11 @@ export default function AboutPage() {
                                 Who we are
                             </p>
 
-                            <h2 className="max-w-xl font-[family-name:var(--font-playfair)] text-4xl leading-[1.15] text-[#252220] sm:text-5xl lg:text-6xl">
+                            <h2 className="max-w-xl font-[family-name:var(--font-playfair)] text-4xl leading-[1.15] text-foreground sm:text-5xl lg:text-6xl">
                                 A space where good grooming comes naturally.
                             </h2>
 
-                            <div className="mt-8 max-w-xl space-y-5 text-sm leading-8 text-[#77716B] sm:text-base">
+                            <div className="mt-8 max-w-xl space-y-5 text-sm leading-8 text-muted sm:text-base">
                                 <p>
                                     Ciao Salon is built around a simple idea: looking after
                                     yourself should be an experience worth making time for.
@@ -195,7 +195,7 @@ export default function AboutPage() {
             </section>
 
             {/* Philosophy */}
-            <section className="bg-[#211D1B] py-24 text-white sm:py-28 lg:py-36">
+            <section className="bg-background-dark py-24 text-white sm:py-28 lg:py-36">
                 <Container>
                     <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
                         <Reveal>
@@ -254,11 +254,11 @@ export default function AboutPage() {
                                 The Ciao experience
                             </p>
 
-                            <h2 className="font-[family-name:var(--font-playfair)] text-4xl leading-[1.15] text-[#252220] sm:text-5xl lg:text-6xl">
+                            <h2 className="font-[family-name:var(--font-playfair)] text-4xl leading-[1.15] text-foreground sm:text-5xl lg:text-6xl">
                                 Come in. Settle down. Leave feeling sharp.
                             </h2>
 
-                            <p className="mt-7 max-w-md text-sm leading-8 text-[#77716B] sm:text-base">
+                            <p className="mt-7 max-w-md text-sm leading-8 text-muted sm:text-base">
                                 The experience matters just as much as the result. From the
                                 atmosphere of our space to the care behind every service,
                                 we want your time with us to feel worthwhile.
@@ -279,10 +279,10 @@ export default function AboutPage() {
                                         </span>
 
                                         <div>
-                                            <h3 className="font-[family-name:var(--font-playfair)] text-2xl text-[#252220]">
+                                            <h3 className="font-[family-name:var(--font-playfair)] text-2xl text-foreground">
                                                 {point.title}
                                             </h3>
-                                            <p className="mt-3 max-w-xl text-sm leading-7 text-[#77716B]">
+                                            <p className="mt-3 max-w-xl text-sm leading-7 text-muted">
                                                 {point.description}
                                             </p>
                                         </div>
@@ -295,18 +295,18 @@ export default function AboutPage() {
             </section>
 
             {/* Values */}
-            <section className="bg-[#F0EBE3] py-24 sm:py-28 lg:py-32">
+            <section className="bg-background-soft py-24 sm:py-28 lg:py-32">
                 <Container>
                     <Reveal className="mx-auto max-w-2xl text-center">
                         <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-brand">
                             What guides us
                         </p>
 
-                        <h2 className="font-[family-name:var(--font-playfair)] text-4xl leading-tight text-[#252220] sm:text-5xl">
+                        <h2 className="font-[family-name:var(--font-playfair)] text-4xl leading-tight text-foreground sm:text-5xl">
                             The values behind every visit.
                         </h2>
 
-                        <p className="mt-5 text-sm leading-7 text-[#77716B] sm:text-base">
+                        <p className="mt-5 text-sm leading-7 text-muted sm:text-base">
                             The standards we hold ourselves to shape every part of the
                             Ciao Salon experience.
                         </p>
@@ -318,9 +318,9 @@ export default function AboutPage() {
 
                             return (
                                 <StaggerItem key={value.number}>
-                                    <article className="group flex h-full flex-col bg-[#F0EBE3] p-7 transition-colors duration-300 hover:bg-white sm:p-8">
+                                    <article className="group flex h-full flex-col bg-background-soft p-7 transition-colors duration-300 hover:bg-white sm:p-8">
                                         <div className="flex items-center justify-between">
-                                            <span className="text-xs tracking-[0.2em] text-[#A49D95]">
+                                            <span className="text-xs tracking-[0.2em] text-muted-light">
                                                 {value.number}
                                             </span>
                                             <Icon
@@ -330,11 +330,11 @@ export default function AboutPage() {
                                             />
                                         </div>
 
-                                        <h3 className="mt-12 font-[family-name:var(--font-playfair)] text-2xl text-[#252220]">
+                                        <h3 className="mt-12 font-[family-name:var(--font-playfair)] text-2xl text-foreground">
                                             {value.title}
                                         </h3>
 
-                                        <p className="mt-4 flex-1 text-sm leading-7 text-[#77716B]">
+                                        <p className="mt-4 flex-1 text-sm leading-7 text-muted">
                                             {value.description}
                                         </p>
                                     </article>

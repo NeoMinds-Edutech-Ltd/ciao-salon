@@ -12,7 +12,7 @@ function SkeletonBlock({
         <div
             aria-hidden="true"
             style={style}
-            className={`animate-pulse rounded-md bg-[#F0EBE3] ${className}`}
+            className={`animate-pulse rounded-md bg-background-soft ${className}`}
         />
     );
 }
@@ -47,7 +47,7 @@ export function ServiceDetailSkeleton() {
                         </div>
 
                         {/* Price and duration */}
-                        <div className="mb-8 grid grid-cols-2 gap-4 border-y border-[#E7E0D7] py-6">
+                        <div className="mb-8 grid grid-cols-2 gap-4 border-y border-border py-6">
                             <div>
                                 <SkeletonBlock className="mb-3 h-3 w-16" />
                                 <SkeletonBlock className="h-7 w-24" />
@@ -78,7 +78,7 @@ export function ServicesPageSkeleton() {
     return (
         <main aria-busy="true" aria-label="Loading services">
             {/* Hero */}
-            <section className="border-b border-[#E7E0D7] bg-background">
+            <section className="border-b border-border bg-background">
                 <Container>
                     <div className="py-20 sm:py-28 lg:py-36">
                         <SkeletonBlock className="mb-7 h-4 w-28" />
@@ -119,7 +119,7 @@ export function ServicesPageSkeleton() {
                         {Array.from({ length: 6 }).map((_, index) => (
                             <div
                                 key={index}
-                                className="overflow-hidden rounded-sm border border-[#E7E0D7] bg-white"
+                                className="overflow-hidden rounded-sm border border-border bg-white"
                             >
                                 <SkeletonBlock className="aspect-[4/3] w-full rounded-none" />
 
@@ -132,7 +132,7 @@ export function ServicesPageSkeleton() {
                                         <SkeletonBlock className="h-3 w-[85%]" />
                                     </div>
 
-                                    <div className="flex items-center justify-between border-t border-[#E7E0D7] pt-5">
+                                    <div className="flex items-center justify-between border-t border-border pt-5">
                                         <div>
                                             <SkeletonBlock className="mb-2 h-3 w-12" />
                                             <SkeletonBlock className="h-6 w-20" />
@@ -167,7 +167,7 @@ export function AppointmentPageSkeleton() {
                     </div>
 
                     {/* Progress steps */}
-                    <div className="mb-10 flex items-center justify-between gap-2 border-b border-[#E7E0D7] pb-8">
+                    <div className="mb-10 flex items-center justify-between gap-2 border-b border-border pb-8">
                         {Array.from({ length: 6 }).map((_, index) => (
                             <div
                                 key={index}
@@ -181,7 +181,7 @@ export function AppointmentPageSkeleton() {
 
                     <div className="grid items-start gap-8 lg:grid-cols-[1fr_340px] lg:gap-12">
                         {/* Main booking form */}
-                        <div className="rounded-sm border border-[#E7E0D7] bg-white p-5 sm:p-8">
+                        <div className="rounded-sm border border-border bg-white p-5 sm:p-8">
                             <SkeletonBlock className="mb-4 h-3 w-24" />
                             <SkeletonBlock className="mb-3 h-8 w-64" />
                             <SkeletonBlock className="mb-8 h-4 w-full max-w-md" />
@@ -191,7 +191,7 @@ export function AppointmentPageSkeleton() {
                                 {Array.from({ length: 3 }).map((_, index) => (
                                     <div
                                         key={index}
-                                        className="rounded-sm border border-[#E7E0D7] p-3"
+                                        className="rounded-sm border border-border p-3"
                                     >
                                         <SkeletonBlock className="mb-3 aspect-square w-full rounded-sm" />
                                         <SkeletonBlock className="mb-2 h-4 w-[80%]" />
@@ -201,14 +201,14 @@ export function AppointmentPageSkeleton() {
                             </div>
 
                             {/* Navigation buttons */}
-                            <div className="flex justify-between border-t border-[#E7E0D7] pt-6">
+                            <div className="flex justify-between border-t border-border pt-6">
                                 <SkeletonBlock className="h-11 w-24 rounded-full" />
                                 <SkeletonBlock className="h-11 w-32 rounded-full" />
                             </div>
                         </div>
 
                         {/* Booking summary */}
-                        <aside className="rounded-sm border border-[#E7E0D7] bg-background p-6">
+                        <aside className="rounded-sm border border-border bg-background p-6">
                             <SkeletonBlock className="mb-7 h-5 w-36" />
 
                             <SkeletonBlock className="mb-3 aspect-[16/9] w-full" />
@@ -216,7 +216,7 @@ export function AppointmentPageSkeleton() {
                             <SkeletonBlock className="mb-3 h-6 w-[80%]" />
                             <SkeletonBlock className="mb-7 h-3 w-24" />
 
-                            <div className="space-y-5 border-t border-[#E7E0D7] pt-6">
+                            <div className="space-y-5 border-t border-border pt-6">
                                 {Array.from({ length: 3 }).map((_, index) => (
                                     <div
                                         key={index}

@@ -49,7 +49,7 @@ export function GallerySection() {
                             <Link
                                 href="/gallery"
                                 aria-label={`View gallery: ${image.label}`}
-                                className="group relative block h-full min-h-[260px] overflow-hidden bg-[#E7E0D7] sm:min-h-[280px] md:min-h-0"
+                                className="group relative block h-full min-h-[260px] overflow-hidden bg-border sm:min-h-[280px] md:min-h-0"
                             >
                                 <div
                                     className={`relative h-full min-h-[260px] overflow-hidden ${index === 0
@@ -77,7 +77,7 @@ export function GallerySection() {
                                             {image.label}
                                         </span>
 
-                                        <span className="flex size-9 shrink-0 items-center justify-center rounded-full border border-white/50 transition-colors duration-300 group-hover:bg-white group-hover:text-[#252220]">
+                                        <span className="flex size-9 shrink-0 items-center justify-center rounded-full border border-white/50 transition-colors duration-300 group-hover:bg-white group-hover:text-foreground">
                                             <ArrowUpRight size={17} />
                                         </span>
                                     </div>

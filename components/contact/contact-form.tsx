@@ -74,7 +74,7 @@ export function ContactForm() {
     if (status === "success") {
         return (
             <div
-                className="flex min-h-[420px] flex-col items-center justify-center bg-[#F0EBE3] px-6 py-12 text-center"
+                className="flex min-h-[420px] flex-col items-center justify-center bg-background-soft px-6 py-12 text-center"
                 role="status"
                 aria-live="polite"
             >
@@ -84,11 +84,11 @@ export function ContactForm() {
                     className="text-brand"
                 />
 
-                <h3 className="mt-6 font-[family-name:var(--font-playfair)] text-3xl text-[#252220]">
+                <h3 className="mt-6 font-[family-name:var(--font-playfair)] text-3xl text-foreground">
                     Message received.
                 </h3>
 
-                <p className="mt-4 max-w-sm text-sm leading-7 text-[#77716B]">
+                <p className="mt-4 max-w-sm text-sm leading-7 text-muted">
                     Thank you for reaching out to Ciao Salon. We appreciate your
                     message and will get back to you as soon as we can.
                 </p>
@@ -125,7 +125,7 @@ export function ContactForm() {
                         value={form.name}
                         onChange={(event) => updateField("name", event.target.value)}
                         placeholder="Enter your name"
-                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-brand"
+                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-foreground outline-none transition-colors placeholder:text-muted-light focus:border-brand"
                     />
                 </div>
 
@@ -147,7 +147,7 @@ export function ContactForm() {
                         value={form.email}
                         onChange={(event) => updateField("email", event.target.value)}
                         placeholder="you@example.com"
-                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-brand"
+                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-foreground outline-none transition-colors placeholder:text-muted-light focus:border-brand"
                     />
                 </div>
 
@@ -168,7 +168,7 @@ export function ContactForm() {
                         value={form.phone}
                         onChange={(event) => updateField("phone", event.target.value)}
                         placeholder="Your phone number"
-                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-brand"
+                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-foreground outline-none transition-colors placeholder:text-muted-light focus:border-brand"
                     />
                 </div>
 
@@ -186,7 +186,7 @@ export function ContactForm() {
                         required
                         value={form.subject}
                         onChange={(event) => updateField("subject", event.target.value)}
-                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-[#252220] outline-none transition-colors focus:border-brand"
+                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-foreground outline-none transition-colors focus:border-brand"
                     >
                         <option value="" disabled>
                             Select a subject
@@ -218,7 +218,7 @@ export function ContactForm() {
                     value={form.message}
                     onChange={(event) => updateField("message", event.target.value)}
                     placeholder="Tell us how we can help..."
-                    className="w-full resize-y border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm leading-7 text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-brand"
+                    className="w-full resize-y border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm leading-7 text-foreground outline-none transition-colors placeholder:text-muted-light focus:border-brand"
                 />
             </div>
 
