@@ -40,7 +40,7 @@ function formatDuration(minutes: number) {
 
 function ServiceCard({ service }: { service: Service }) {
     return (
-        <article className="group flex h-full flex-col overflow-hidden border border-[#E7E0D7] bg-white transition-colors duration-300 hover:border-[#702C3B]/40">
+        <article className="group flex h-full flex-col overflow-hidden border border-[#E7E0D7] bg-white transition-colors duration-300 hover:border-brand/40">
             {/* Service image */}
             <div className="relative aspect-[5/3] overflow-hidden bg-[#F0EBE3]">
                 {service.image ? (
@@ -60,19 +60,19 @@ function ServiceCard({ service }: { service: Service }) {
                         <Scissors
                             size={36}
                             strokeWidth={1}
-                            className="text-[#702C3B]/40"
+                            className="text-brand/40"
                         />
                     </div>
                 )}
 
                 {service.featured && (
-                    <span className="absolute left-4 top-4 inline-flex items-center gap-1.5 bg-[#702C3B] px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.13em] text-white">
+                    <span className="absolute left-4 top-4 inline-flex items-center gap-1.5 bg-brand px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.13em] text-white">
                         <Sparkles size={12} />
                         Signature service
                     </span>
                 )}
 
-                <span className="absolute bottom-4 left-4 bg-white/95 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.13em] text-[#702C3B]">
+                <span className="absolute bottom-4 left-4 bg-white/95 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.13em] text-brand">
                     {service.category.name}
                 </span>
             </div>
@@ -80,11 +80,11 @@ function ServiceCard({ service }: { service: Service }) {
             {/* Service details */}
             <div className="flex flex-1 flex-col p-5 sm:p-6">
                 <div className="flex items-start justify-between gap-4">
-                    <h3 className="font-[var(--font-playfair)] text-2xl leading-tight text-[#252220] transition-colors duration-300 group-hover:text-[#702C3B]">
+                    <h3 className="font-[var(--font-playfair)] text-2xl leading-tight text-[#252220] transition-colors duration-300 group-hover:text-brand">
                         {service.name}
                     </h3>
 
-                    <p className="shrink-0 text-lg font-semibold tabular-nums text-[#702C3B]">
+                    <p className="shrink-0 text-lg font-semibold tabular-nums text-brand">
                         {currencyFormatter.format(service.price)}
                     </p>
                 </div>
@@ -101,7 +101,7 @@ function ServiceCard({ service }: { service: Service }) {
                 <Link
                     href={`/book?service=${encodeURIComponent(service.slug)}`}
                     aria-label={`Book ${service.name}`}
-                    className="mt-5 inline-flex min-h-12 items-center justify-center gap-2 border border-[#702C3B] px-5 py-3 text-sm font-semibold text-[#702C3B] transition-colors duration-300 hover:bg-[#702C3B] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#702C3B] focus-visible:ring-offset-2"
+                    className="mt-5 inline-flex min-h-12 items-center justify-center gap-2 border border-brand px-5 py-3 text-sm font-semibold text-brand transition-colors duration-300 hover:bg-brand hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
                 >
                     Book this service
                     <ArrowUpRight size={16} />
@@ -201,9 +201,9 @@ export function ServiceExplorer({
                                 onClick={() =>
                                     setActiveCategory(category.value)
                                 }
-                                className={`shrink-0 border px-4 py-3 text-xs font-semibold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#702C3B] focus-visible:ring-offset-2 sm:px-5 ${isActive
-                                        ? "border-[#702C3B] bg-[#702C3B] text-white"
-                                        : "border-[#E7E0D7] bg-white text-[#77716B] hover:border-[#702C3B]/50 hover:text-[#702C3B]"
+                                className={`shrink-0 border px-4 py-3 text-xs font-semibold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 sm:px-5 ${isActive
+                                        ? "border-brand bg-brand text-white"
+                                        : "border-[#E7E0D7] bg-white text-[#77716B] hover:border-brand/50 hover:text-brand"
                                     }`}
                             >
                                 {category.label}
@@ -242,7 +242,7 @@ export function ServiceExplorer({
                     <button
                         type="button"
                         onClick={() => setActiveCategory("All")}
-                        className="shrink-0 text-xs font-semibold text-[#702C3B] underline underline-offset-4 transition-colors hover:text-[#51202C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#702C3B]"
+                        className="shrink-0 text-xs font-semibold text-brand underline underline-offset-4 transition-colors hover:text-[#51202C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
                     >
                         Clear filter
                     </button>
@@ -287,7 +287,7 @@ export function ServiceExplorer({
                     <button
                         type="button"
                         onClick={() => setActiveCategory("All")}
-                        className="mt-5 text-sm font-semibold text-[#702C3B] underline underline-offset-4 hover:text-[#51202C]"
+                        className="mt-5 text-sm font-semibold text-brand underline underline-offset-4 hover:text-[#51202C]"
                     >
                         View all services
                     </button>
@@ -341,7 +341,7 @@ export function ServiceExplorer({
 
 // function ServiceCard({ service }: { service: Service }) {
 //     return (
-//         <article className="group flex h-full flex-col overflow-hidden border border-[#E7E0D7] bg-white transition-colors duration-300 hover:border-[#702C3B]/40">
+//         <article className="group flex h-full flex-col overflow-hidden border border-[#E7E0D7] bg-white transition-colors duration-300 hover:border-brand/40">
 //             {/* Image */}
 //             <div className="relative aspect-[5/3] overflow-hidden bg-[#F0EBE3]">
 //                 {service.image ? (
@@ -358,19 +358,19 @@ export function ServiceExplorer({
 //                         <Scissors
 //                             size={36}
 //                             strokeWidth={1}
-//                             className="text-[#702C3B]/40"
+//                             className="text-brand/40"
 //                         />
 //                     </div>
 //                 )}
 
 //                 {service.featured && (
-//                     <span className="absolute left-4 top-4 inline-flex items-center gap-1.5 bg-[#702C3B] px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.13em] text-white">
+//                     <span className="absolute left-4 top-4 inline-flex items-center gap-1.5 bg-brand px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.13em] text-white">
 //                         <Sparkles size={12} />
 //                         Signature service
 //                     </span>
 //                 )}
 
-//                 <span className="absolute bottom-4 left-4 bg-white/95 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.13em] text-[#702C3B]">
+//                 <span className="absolute bottom-4 left-4 bg-white/95 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.13em] text-brand">
 //                     {service.category}
 //                 </span>
 //             </div>
@@ -378,11 +378,11 @@ export function ServiceExplorer({
 //             {/* Details */}
 //             <div className="flex flex-1 flex-col p-5 sm:p-6">
 //                 <div className="flex items-start justify-between gap-4">
-//                     <h3 className="font-[var(--font-playfair)] text-2xl leading-tight text-[#252220] transition-colors duration-300 group-hover:text-[#702C3B]">
+//                     <h3 className="font-[var(--font-playfair)] text-2xl leading-tight text-[#252220] transition-colors duration-300 group-hover:text-brand">
 //                         {service.name}
 //                     </h3>
 
-//                     <p className="shrink-0 text-lg font-semibold tabular-nums text-[#702C3B]">
+//                     <p className="shrink-0 text-lg font-semibold tabular-nums text-brand">
 //                         {currencyFormatter.format(service.price)}
 //                     </p>
 //                 </div>
@@ -398,7 +398,7 @@ export function ServiceExplorer({
 
 //                 <Link
 //                     href={`/book?service=${encodeURIComponent(service.slug)}`}
-//                     className="mt-5 inline-flex min-h-12 items-center justify-center gap-2 border border-[#702C3B] px-5 py-3 text-sm font-semibold text-[#702C3B] transition-colors duration-300 hover:bg-[#702C3B] hover:text-white"
+//                     className="mt-5 inline-flex min-h-12 items-center justify-center gap-2 border border-brand px-5 py-3 text-sm font-semibold text-brand transition-colors duration-300 hover:bg-brand hover:text-white"
 //                 >
 //                     Book this service
 //                     <ArrowUpRight size={16} />
@@ -481,8 +481,8 @@ export function ServiceExplorer({
 //                                 aria-pressed={isActive}
 //                                 onClick={() => setActiveCategory(category.value)}
 //                                 className={`shrink-0 border px-4 py-3 text-xs font-semibold transition-colors duration-200 sm:px-5 ${isActive
-//                                         ? "border-[#702C3B] bg-[#702C3B] text-white"
-//                                         : "border-[#E7E0D7] bg-white text-[#77716B] hover:border-[#702C3B]/50 hover:text-[#702C3B]"
+//                                         ? "border-brand bg-brand text-white"
+//                                         : "border-[#E7E0D7] bg-white text-[#77716B] hover:border-brand/50 hover:text-brand"
 //                                     }`}
 //                             >
 //                                 {category.label}
@@ -515,7 +515,7 @@ export function ServiceExplorer({
 //                     <button
 //                         type="button"
 //                         onClick={() => setActiveCategory("All")}
-//                         className="text-xs font-semibold text-[#702C3B] underline underline-offset-4 transition-colors hover:text-[#51202C]"
+//                         className="text-xs font-semibold text-brand underline underline-offset-4 transition-colors hover:text-[#51202C]"
 //                     >
 //                         Clear filter
 //                     </button>

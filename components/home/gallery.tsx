@@ -24,7 +24,7 @@ export function GallerySection() {
                     <Reveal direction="up">
                         <Link
                             href="/gallery"
-                            className="group inline-flex w-fit items-center gap-2 border-b border-[#702C3B]/40 pb-2 text-sm font-semibold text-[#702C3B] transition-colors hover:border-[#51202C] hover:text-[#51202C]"
+                            className="group inline-flex w-fit items-center gap-2 border-b border-brand/40 pb-2 text-sm font-semibold text-brand transition-colors hover:border-[#51202C] hover:text-[#51202C]"
                         >
                             Explore our gallery
                             <ArrowUpRight

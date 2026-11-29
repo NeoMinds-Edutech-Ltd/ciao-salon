@@ -81,7 +81,7 @@ export function ContactForm() {
                 <CheckCircle2
                     size={42}
                     strokeWidth={1.4}
-                    className="text-[#702C3B]"
+                    className="text-brand"
                 />
 
                 <h3 className="mt-6 font-[family-name:var(--font-playfair)] text-3xl text-[#252220]">
@@ -96,7 +96,7 @@ export function ContactForm() {
                 <button
                     type="button"
                     onClick={() => setStatus("idle")}
-                    className="mt-8 text-sm font-semibold text-[#702C3B] underline underline-offset-4 transition-colors hover:text-[#51202C]"
+                    className="mt-8 text-sm font-semibold text-brand underline underline-offset-4 transition-colors hover:text-[#51202C]"
                 >
                     Send another message
                 </button>
@@ -125,7 +125,7 @@ export function ContactForm() {
                         value={form.name}
                         onChange={(event) => updateField("name", event.target.value)}
                         placeholder="Enter your name"
-                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-[#702C3B]"
+                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-brand"
                     />
                 </div>
 
@@ -147,7 +147,7 @@ export function ContactForm() {
                         value={form.email}
                         onChange={(event) => updateField("email", event.target.value)}
                         placeholder="you@example.com"
-                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-[#702C3B]"
+                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-brand"
                     />
                 </div>
 
@@ -168,7 +168,7 @@ export function ContactForm() {
                         value={form.phone}
                         onChange={(event) => updateField("phone", event.target.value)}
                         placeholder="Your phone number"
-                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-[#702C3B]"
+                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-brand"
                     />
                 </div>
 
@@ -186,7 +186,7 @@ export function ContactForm() {
                         required
                         value={form.subject}
                         onChange={(event) => updateField("subject", event.target.value)}
-                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-[#252220] outline-none transition-colors focus:border-[#702C3B]"
+                        className="w-full border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm text-[#252220] outline-none transition-colors focus:border-brand"
                     >
                         <option value="" disabled>
                             Select a subject
@@ -218,7 +218,7 @@ export function ContactForm() {
                     value={form.message}
                     onChange={(event) => updateField("message", event.target.value)}
                     placeholder="Tell us how we can help..."
-                    className="w-full resize-y border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm leading-7 text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-[#702C3B]"
+                    className="w-full resize-y border-b border-[#D8CFC4] bg-transparent px-0 py-3 text-sm leading-7 text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-brand"
                 />
             </div>
 
@@ -256,7 +256,7 @@ export function ContactForm() {
                 <button
                     type="submit"
                     disabled={status === "submitting"}
-                    className="inline-flex min-h-14 items-center justify-center gap-3 bg-[#702C3B] px-7 text-sm font-semibold text-white transition-colors duration-300 hover:bg-[#51202C] disabled:cursor-not-allowed disabled:opacity-60"
+                    className="inline-flex min-h-14 items-center justify-center gap-3 bg-brand px-7 text-sm font-semibold text-white transition-colors duration-300 hover:bg-[#51202C] disabled:cursor-not-allowed disabled:opacity-60"
                 >
                     {status === "submitting" ? (
                         <>

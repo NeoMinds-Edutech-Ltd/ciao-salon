@@ -33,7 +33,7 @@ export function BarberCard({ barber }: BarberCardProps) {
             <div className="flex flex-1 flex-col pt-6">
                 <div className="flex flex-wrap items-start justify-between gap-3">
                     <div>
-                        <h2 className="font-[var(--font-playfair)] text-2xl text-[#252220] transition-colors duration-300 group-hover:text-[#702C3B] sm:text-3xl">
+                        <h2 className="font-[var(--font-playfair)] text-2xl text-[#252220] transition-colors duration-300 group-hover:text-brand sm:text-3xl">
                             {barber.name}
                         </h2>
 
@@ -54,7 +54,7 @@ export function BarberCard({ barber }: BarberCardProps) {
                 </p>
 
                 <div className="mt-5">
-                    <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.17em] text-[#702C3B]">
+                    <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.17em] text-brand">
                         Specialties
                     </p>
 
@@ -73,7 +73,7 @@ export function BarberCard({ barber }: BarberCardProps) {
                 <div className="mt-auto pt-7">
                     <Link
                         href={`/book?barber=${encodeURIComponent(barber.slug)}`}
-                        className="group/link inline-flex min-h-12 w-full items-center justify-center gap-2 border border-[#702C3B] px-5 py-3 text-sm font-semibold text-[#702C3B] transition-colors duration-300 hover:bg-[#702C3B] hover:text-white"
+                        className="group/link inline-flex min-h-12 w-full items-center justify-center gap-2 border border-brand px-5 py-3 text-sm font-semibold text-brand transition-colors duration-300 hover:bg-brand hover:text-white"
                     >
                         Book with {barber.name.split(" ")[0]}
                         <ArrowUpRight

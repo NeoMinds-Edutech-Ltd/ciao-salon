@@ -31,7 +31,7 @@ export default function BarbersPage() {
                                 <h1 className="max-w-3xl font-[var(--font-playfair)] text-5xl leading-[1.08] tracking-tight text-[#252220] sm:text-6xl lg:text-7xl">
                                     Good hands.
                                     <br />
-                                    <span className="italic text-[#702C3B]">
+                                    <span className="italic text-brand">
                                         Great results.
                                     </span>
                                 </h1>
@@ -49,7 +49,7 @@ export default function BarbersPage() {
 
                                 <Link
                                     href="#our-team"
-                                    className="group mt-7 inline-flex items-center gap-3 text-sm font-semibold text-[#702C3B] transition-colors hover:text-[#51202C]"
+                                    className="group mt-7 inline-flex items-center gap-3 text-sm font-semibold text-brand transition-colors hover:text-[#51202C]"
                                 >
                                     Meet our barbers
                                     <ArrowDown
@@ -103,7 +103,7 @@ export default function BarbersPage() {
                         <Reveal direction="up">
                             <Link
                                 href="/book"
-                                className="group inline-flex min-h-14 shrink-0 items-center justify-center gap-3 bg-[#702C3B] px-7 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-[#51202C] active:scale-[0.98]"
+                                className="group inline-flex min-h-14 shrink-0 items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-[#51202C] active:scale-[0.98]"
                             >
                                 Book an appointment
                                 <ArrowUpRight

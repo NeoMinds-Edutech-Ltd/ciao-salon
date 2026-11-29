@@ -69,7 +69,7 @@ export default function ContactPage() {
                     <div className="grid gap-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
                         {/* Information */}
                         <Reveal>
-                            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-[#702C3B]">
+                            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-brand">
                                 Contact information
                             </p>
 
@@ -86,7 +86,7 @@ export default function ContactPage() {
                             <div className="mt-10 space-y-8">
                                 {/* Location */}
                                 <div className="flex gap-5">
-                                    <div className="flex size-11 shrink-0 items-center justify-center bg-[#F0EBE3] text-[#702C3B]">
+                                    <div className="flex size-11 shrink-0 items-center justify-center bg-[#F0EBE3] text-brand">
                                         <MapPin size={19} strokeWidth={1.6} />
                                     </div>
 
@@ -107,7 +107,7 @@ export default function ContactPage() {
                                             href={mapsUrl}
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            className="mt-3 inline-flex items-center gap-2 text-xs font-semibold text-[#702C3B] transition-colors hover:text-[#51202C]"
+                                            className="mt-3 inline-flex items-center gap-2 text-xs font-semibold text-brand transition-colors hover:text-[#51202C]"
                                         >
                                             Get directions
                                             <ArrowUpRight size={15} />
@@ -117,7 +117,7 @@ export default function ContactPage() {
 
                                 {/* Phone */}
                                 <div className="flex gap-5">
-                                    <div className="flex size-11 shrink-0 items-center justify-center bg-[#F0EBE3] text-[#702C3B]">
+                                    <div className="flex size-11 shrink-0 items-center justify-center bg-[#F0EBE3] text-brand">
                                         <Phone size={19} strokeWidth={1.6} />
                                     </div>
 
@@ -128,7 +128,7 @@ export default function ContactPage() {
 
                                         <a
                                             href={`tel:${contact.phoneHref}`}
-                                            className="mt-2 block text-sm text-[#77716B] transition-colors hover:text-[#702C3B]"
+                                            className="mt-2 block text-sm text-[#77716B] transition-colors hover:text-brand"
                                         >
                                             {contact.phone}
                                         </a>
@@ -137,7 +137,7 @@ export default function ContactPage() {
 
                                 {/* Email */}
                                 <div className="flex gap-5">
-                                    <div className="flex size-11 shrink-0 items-center justify-center bg-[#F0EBE3] text-[#702C3B]">
+                                    <div className="flex size-11 shrink-0 items-center justify-center bg-[#F0EBE3] text-brand">
                                         <Mail size={19} strokeWidth={1.6} />
                                     </div>
 
@@ -148,7 +148,7 @@ export default function ContactPage() {
 
                                         <a
                                             href={`mailto:${contact.email}`}
-                                            className="mt-2 block break-all text-sm text-[#77716B] transition-colors hover:text-[#702C3B]"
+                                            className="mt-2 block break-all text-sm text-[#77716B] transition-colors hover:text-brand"
                                         >
                                             {contact.email}
                                         </a>
@@ -176,7 +176,7 @@ export default function ContactPage() {
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                                 aria-label={`Visit our ${social.label} page`}
-                                                className="inline-flex items-center gap-2 border border-[#DED6CC] px-4 py-3 text-xs font-semibold text-[#514B46] transition-colors duration-300 hover:border-[#702C3B] hover:bg-[#702C3B] hover:text-white"
+                                                className="inline-flex items-center gap-2 border border-[#DED6CC] px-4 py-3 text-xs font-semibold text-[#514B46] transition-colors duration-300 hover:border-brand hover:bg-brand hover:text-white"
                                             >
                                                 {Icon && <Icon size={16} />}
                                                 {social.label}
@@ -191,7 +191,7 @@ export default function ContactPage() {
                         {/* Form */}
                         <Reveal className="bg-white p-6 shadow-[0_12px_50px_rgba(37,34,32,0.045)] sm:p-10 lg:p-12">
                             <div className="mb-10">
-                                <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#702C3B]">
+                                <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-brand">
                                     Send an enquiry
                                 </p>
 
@@ -215,11 +215,11 @@ export default function ContactPage() {
                 <Container>
                     <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
                         <Reveal>
-                            <div className="flex size-12 items-center justify-center bg-[#702C3B] text-white">
+                            <div className="flex size-12 items-center justify-center bg-brand text-white">
                                 <Clock3 size={21} strokeWidth={1.5} />
                             </div>
 
-                            <p className="mt-7 text-xs font-semibold uppercase tracking-[0.22em] text-[#702C3B]">
+                            <p className="mt-7 text-xs font-semibold uppercase tracking-[0.22em] text-brand">
                                 Plan your visit
                             </p>
 
@@ -275,7 +275,7 @@ export default function ContactPage() {
                 <Container>
                     <Reveal className="mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
                         <div>
-                            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.22em] text-[#702C3B]">
+                            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.22em] text-brand">
                                 Visit Ciao Salon
                             </p>
 
@@ -292,7 +292,7 @@ export default function ContactPage() {
                             href={mapsUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-[#702C3B] transition-colors hover:text-[#51202C]"
+                            className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-brand transition-colors hover:text-[#51202C]"
                         >
                             Open in Google Maps
                             <ArrowUpRight size={17} />

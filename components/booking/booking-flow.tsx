@@ -144,7 +144,7 @@ function StepProgress({ currentStep }: { currentStep: Step }) {
                     <div
                         key={step}
                         className={`h-1.5 flex-1 rounded-full transition-colors ${index <= currentStep
-                                ? "bg-[#702C3B]"
+                                ? "bg-brand"
                                 : "bg-[#E7E0D7]"
                             }`}
                     />
@@ -178,7 +178,7 @@ function BookingServiceSummary({
             </div>
 
             <div className="min-w-0 flex-1">
-                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#702C3B]">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand">
                     {service.category.name}
                 </p>
 
@@ -195,7 +195,7 @@ function BookingServiceSummary({
 
             <Link
                 href={`/book?service=${encodeURIComponent(service.slug)}`}
-                className="hidden text-xs font-semibold text-[#702C3B] hover:underline sm:inline"
+                className="hidden text-xs font-semibold text-brand hover:underline sm:inline"
             >
                 Change
             </Link>
@@ -224,7 +224,7 @@ function Field({
         <label className="block">
             <span className="mb-2 block text-sm font-medium text-[#252220]">
                 {label}
-                {required && <span className="ml-1 text-[#702C3B]">*</span>}
+                {required && <span className="ml-1 text-brand">*</span>}
             </span>
 
             <input
@@ -234,7 +234,7 @@ function Field({
                 placeholder={placeholder}
                 required={required}
                 autoComplete={autoComplete}
-                className="h-12 w-full border border-[#E7E0D7] bg-white px-4 text-sm text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-[#702C3B]"
+                className="h-12 w-full border border-[#E7E0D7] bg-white px-4 text-sm text-[#252220] outline-none transition-colors placeholder:text-[#A49D95] focus:border-brand"
             />
         </label>
     );
@@ -408,14 +408,14 @@ export function BookingFlow({ service }: BookingFlowProps) {
     }
 
     const inputClass =
-        "h-12 w-full border border-[#E7E0D7] bg-white px-4 text-sm text-[#252220] outline-none focus:border-[#702C3B]";
+        "h-12 w-full border border-[#E7E0D7] bg-white px-4 text-sm text-[#252220] outline-none focus:border-brand";
 
     return (
         <div className="mx-auto max-w-5xl">
             <div className="mb-8">
                 <Link
                     href={`/book?service=${encodeURIComponent(service.slug)}`}
-                    className="inline-flex items-center gap-2 text-sm text-[#77716B] transition-colors hover:text-[#702C3B]"
+                    className="inline-flex items-center gap-2 text-sm text-[#77716B] transition-colors hover:text-brand"
                 >
                     <ArrowLeft size={16} />
                     Back to service details
@@ -451,7 +451,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                     {step === 0 && (
                         <div className="pt-8">
                             <div className="mb-6">
-                                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#702C3B]">
+                                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand">
                                     Step 1
                                 </p>
                                 <h2 className="mt-2 font-[var(--font-playfair)] text-2xl text-[#252220]">
@@ -473,11 +473,11 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                         type="button"
                                         onClick={() => setSelectedBarberId("")}
                                         className={`flex min-h-24 items-center gap-4 border p-4 text-left transition-colors ${selectedBarberId === ""
-                                                ? "border-[#702C3B] bg-[#702C3B]/[0.04]"
+                                                ? "border-brand bg-brand/[0.04]"
                                                 : "border-[#E7E0D7] hover:border-[#A65C68]"
                                             }`}
                                     >
-                                        <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#F0EBE3] text-[#702C3B]">
+                                        <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#F0EBE3] text-brand">
                                             <Scissors size={21} />
                                         </div>
                                         <div>
@@ -489,7 +489,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                             </p>
                                         </div>
                                         {selectedBarberId === "" && (
-                                            <Check size={17} className="ml-auto text-[#702C3B]" />
+                                            <Check size={17} className="ml-auto text-brand" />
                                         )}
                                     </button>
 
@@ -502,7 +502,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                                 type="button"
                                                 onClick={() => setSelectedBarberId(barber.id)}
                                                 className={`flex min-h-24 items-center gap-4 border p-4 text-left transition-colors ${selected
-                                                        ? "border-[#702C3B] bg-[#702C3B]/[0.04]"
+                                                        ? "border-brand bg-brand/[0.04]"
                                                         : "border-[#E7E0D7] hover:border-[#A65C68]"
                                                     }`}
                                             >
@@ -516,7 +516,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                                             className="object-cover"
                                                         />
                                                     ) : (
-                                                        <div className="flex h-full items-center justify-center text-[#702C3B]">
+                                                        <div className="flex h-full items-center justify-center text-brand">
                                                             <UserRound size={21} />
                                                         </div>
                                                     )}
@@ -532,7 +532,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                                 </div>
 
                                                 {selected && (
-                                                    <Check size={17} className="ml-auto text-[#702C3B]" />
+                                                    <Check size={17} className="ml-auto text-brand" />
                                                 )}
                                             </button>
                                         );
@@ -545,7 +545,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                     {/* STEP 2: DATE */}
                     {step === 1 && (
                         <div className="pt-8">
-                            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#702C3B]">
+                            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand">
                                 Step 2
                             </p>
                             <h2 className="mt-2 font-[var(--font-playfair)] text-2xl text-[#252220]">
@@ -563,7 +563,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                 <div className="relative">
                                     <CalendarDays
                                         size={18}
-                                        className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#702C3B]"
+                                        className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-brand"
                                     />
                                     <input
                                         type="date"
@@ -585,7 +585,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                     {/* STEP 3: TIME */}
                     {step === 2 && (
                         <div className="pt-8">
-                            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#702C3B]">
+                            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand">
                                 Step 3
                             </p>
                             <h2 className="mt-2 font-[var(--font-playfair)] text-2xl text-[#252220]">
@@ -609,7 +609,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                 </div>
                             ) : slots.length === 0 ? (
                                 <div className="mt-7 border border-[#E7E0D7] bg-[#F8F5F0] p-6">
-                                    <CalendarDays size={24} className="text-[#702C3B]" />
+                                    <CalendarDays size={24} className="text-brand" />
                                     <p className="mt-4 font-semibold text-[#252220]">
                                         No available times for this date.
                                     </p>
@@ -619,7 +619,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                     <button
                                         type="button"
                                         onClick={() => setStep(1)}
-                                        className="mt-4 text-sm font-semibold text-[#702C3B] hover:underline"
+                                        className="mt-4 text-sm font-semibold text-brand hover:underline"
                                     >
                                         Choose another date
                                     </button>
@@ -637,7 +637,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                                 type="button"
                                                 onClick={() => setSelectedSlot(slot)}
                                                 className={`border px-3 py-4 text-center transition-colors ${selected
-                                                        ? "border-[#702C3B] bg-[#702C3B] text-white"
+                                                        ? "border-brand bg-brand text-white"
                                                         : "border-[#E7E0D7] text-[#252220] hover:border-[#A65C68]"
                                                     }`}
                                             >
@@ -663,7 +663,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                 type="button"
                                 onClick={loadSlots}
                                 disabled={loadingSlots}
-                                className="mt-5 text-xs font-semibold text-[#702C3B] hover:underline disabled:opacity-50"
+                                className="mt-5 text-xs font-semibold text-brand hover:underline disabled:opacity-50"
                             >
                                 Refresh availability
                             </button>
@@ -673,7 +673,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                     {/* STEP 4: CUSTOMER DETAILS */}
                     {step === 3 && (
                         <div className="pt-8">
-                            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#702C3B]">
+                            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand">
                                 Step 4
                             </p>
                             <h2 className="mt-2 font-[var(--font-playfair)] text-2xl text-[#252220]">
@@ -737,7 +737,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                         updateCustomer("customerNotes", event.target.value)
                                     }
                                     placeholder="Anything you'd like your barber to know?"
-                                    className="w-full resize-y border border-[#E7E0D7] bg-white px-4 py-3 text-sm text-[#252220] outline-none placeholder:text-[#A49D95] focus:border-[#702C3B]"
+                                    className="w-full resize-y border border-[#E7E0D7] bg-white px-4 py-3 text-sm text-[#252220] outline-none placeholder:text-[#A49D95] focus:border-brand"
                                 />
                             </label>
                         </div>
@@ -746,7 +746,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                     {/* STEP 5: REVIEW */}
                     {step === 4 && selectedSlot && (
                         <div className="pt-8">
-                            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#702C3B]">
+                            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand">
                                 Step 5
                             </p>
                             <h2 className="mt-2 font-[var(--font-playfair)] text-2xl text-[#252220]">
@@ -811,7 +811,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                     {/* STEP 6: CONFIRMATION */}
                     {step === 5 && appointment && (
                         <div className="py-12 text-center">
-                            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#702C3B]/10 text-[#702C3B]">
+                            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-brand/10 text-brand">
                                 <CheckCircle2 size={34} />
                             </div>
 
@@ -829,7 +829,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                     Booking reference
                                 </p>
 
-                                <p className="mt-3 break-all text-xl font-semibold tracking-wider text-[#702C3B]">
+                                <p className="mt-3 break-all text-xl font-semibold tracking-wider text-brand">
                                     {appointment.bookingReference}
                                 </p>
 
@@ -855,7 +855,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
 
                             <Link
                                 href="/"
-                                className="mt-8 inline-flex items-center justify-center gap-2 bg-[#702C3B] px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#51202C]"
+                                className="mt-8 inline-flex items-center justify-center gap-2 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#51202C]"
                             >
                                 Back to homepage
                                 <ArrowRight size={16} />
@@ -869,7 +869,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                 type="button"
                                 onClick={goBack}
                                 disabled={step === 0}
-                                className="inline-flex items-center justify-center gap-2 py-3 text-sm font-semibold text-[#77716B] transition-colors hover:text-[#702C3B] disabled:invisible"
+                                className="inline-flex items-center justify-center gap-2 py-3 text-sm font-semibold text-[#77716B] transition-colors hover:text-brand disabled:invisible"
                             >
                                 <ArrowLeft size={16} />
                                 Back
@@ -883,7 +883,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                         (step === 0 && loadingBarbers) ||
                                         (step === 2 && (!selectedSlot || loadingSlots))
                                     }
-                                    className="inline-flex items-center justify-center gap-3 bg-[#702C3B] px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#51202C] disabled:cursor-not-allowed disabled:opacity-50"
+                                    className="inline-flex items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#51202C] disabled:cursor-not-allowed disabled:opacity-50"
                                 >
                                     Continue
                                     <ArrowRight size={16} />
@@ -893,7 +893,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                     type="button"
                                     onClick={submitBooking}
                                     disabled={submitting}
-                                    className="inline-flex items-center justify-center gap-3 bg-[#702C3B] px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#51202C] disabled:cursor-not-allowed disabled:opacity-60"
+                                    className="inline-flex items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#51202C] disabled:cursor-not-allowed disabled:opacity-60"
                                 >
                                     {submitting ? (
                                         <>
@@ -913,7 +913,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                 </section>
 
                 <aside className="h-fit border border-[#E7E0D7] bg-white p-6 lg:sticky lg:top-28">
-                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#702C3B]">
+                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand">
                         Your appointment
                     </p>
 
@@ -989,7 +989,7 @@ function ReviewRow({
             <span className="text-sm text-[#77716B]">{label}</span>
             <span
                 className={`text-right text-sm ${strong
-                        ? "font-semibold text-[#702C3B]"
+                        ? "font-semibold text-brand"
                         : "font-medium text-[#252220]"
                     }`}
             >
@@ -1010,7 +1010,7 @@ function SummaryItem({
 }) {
     return (
         <div className="flex gap-3">
-            <div className="mt-0.5 text-[#702C3B]">{icon}</div>
+            <div className="mt-0.5 text-brand">{icon}</div>
             <div className="min-w-0">
                 <p className="text-xs text-[#A49D95]">{label}</p>
                 <p className="mt-1 break-words text-sm font-medium text-[#252220]">

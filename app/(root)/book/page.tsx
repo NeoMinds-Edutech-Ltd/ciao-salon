@@ -86,7 +86,7 @@ async function BookServiceContent({
                     <Reveal>
                         <Link
                             href="/services"
-                            className="mb-10 inline-flex items-center gap-2 text-sm font-medium text-[#77716B] transition-colors hover:text-[#702C3B]"
+                            className="mb-10 inline-flex items-center gap-2 text-sm font-medium text-[#77716B] transition-colors hover:text-brand"
                         >
                             <ArrowLeft size={16} />
                             Back to services
@@ -120,8 +120,8 @@ async function BookServiceContent({
 
                         <Reveal delay={0.1}>
                             <div className="max-w-xl">
-                                <span className="mb-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#702C3B]">
-                                    <span className="h-px w-7 bg-[#702C3B]" />
+                                <span className="mb-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-brand">
+                                    <span className="h-px w-7 bg-brand" />
                                     {service.category.name}
                                 </span>
 
@@ -150,7 +150,7 @@ async function BookServiceContent({
                                             Duration
                                         </p>
                                         <p className="mt-2 flex items-center gap-2 text-lg font-semibold text-[#252220]">
-                                            <Clock3 size={17} className="text-[#702C3B]" />
+                                            <Clock3 size={17} className="text-brand" />
                                             {duration}
                                         </p>
                                     </div>
@@ -168,7 +168,7 @@ async function BookServiceContent({
                                     </ButtonLink>
 
                                     <p className="flex items-center gap-2 text-xs text-[#77716B]">
-                                        <Check size={14} className="text-[#702C3B]" />
+                                        <Check size={14} className="text-brand" />
                                         Select your preferred barber and appointment time next.
                                     </p>
                                 </div>

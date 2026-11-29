@@ -140,7 +140,7 @@ export default function AboutPage() {
                                 />
                             </div>
 
-                            <div className="absolute -bottom-7 -right-4 hidden max-w-[220px] bg-[#702C3B] p-7 text-white sm:block lg:-right-8">
+                            <div className="absolute -bottom-7 -right-4 hidden max-w-[220px] bg-brand p-7 text-white sm:block lg:-right-8">
                                 <p className="font-[family-name:var(--font-playfair)] text-3xl leading-tight">
                                     The art of looking sharp.
                                 </p>
@@ -151,7 +151,7 @@ export default function AboutPage() {
                         </Reveal>
 
                         <Reveal>
-                            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-[#702C3B]">
+                            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-brand">
                                 Who we are
                             </p>
 
@@ -184,7 +184,7 @@ export default function AboutPage() {
                             <div className="mt-10 h-px w-full bg-[#E7E0D7]" />
 
                             <div className="mt-7 flex items-center gap-4">
-                                <span className="h-10 w-1 bg-[#702C3B]" />
+                                <span className="h-10 w-1 bg-brand" />
                                 <p className="font-[family-name:var(--font-playfair)] text-xl italic text-[#51202C]">
                                     Good grooming. A better feeling.
                                 </p>
@@ -250,7 +250,7 @@ export default function AboutPage() {
                 <Container>
                     <div className="grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-24">
                         <Reveal>
-                            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-[#702C3B]">
+                            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-brand">
                                 The Ciao experience
                             </p>
 
@@ -298,7 +298,7 @@ export default function AboutPage() {
             <section className="bg-[#F0EBE3] py-24 sm:py-28 lg:py-32">
                 <Container>
                     <Reveal className="mx-auto max-w-2xl text-center">
-                        <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-[#702C3B]">
+                        <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-brand">
                             What guides us
                         </p>
 
@@ -326,7 +326,7 @@ export default function AboutPage() {
                                             <Icon
                                                 size={22}
                                                 strokeWidth={1.5}
-                                                className="text-[#702C3B] transition-transform duration-300 group-hover:-translate-y-1"
+                                                className="text-brand transition-transform duration-300 group-hover:-translate-y-1"
                                             />
                                         </div>
 

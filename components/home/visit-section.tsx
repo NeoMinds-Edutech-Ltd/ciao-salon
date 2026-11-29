@@ -63,7 +63,7 @@ export function VisitSection() {
                     <Reveal direction="right">
                         <div className="h-full border border-[#E0D8CD] bg-white p-7 sm:p-10">
                             <div className="mb-8 flex items-center gap-3">
-                                <div className="flex size-11 items-center justify-center bg-[#F8F5F0] text-[#702C3B]">
+                                <div className="flex size-11 items-center justify-center bg-[#F8F5F0] text-brand">
                                     <Clock3 size={20} strokeWidth={1.5} />
                                 </div>
 
@@ -102,7 +102,7 @@ export function VisitSection() {
                             <div className="mt-9 border-t border-[#E7E0D7] pt-6">
                                 <Link
                                     href="/book"
-                                    className="group inline-flex items-center gap-2 text-sm font-semibold text-[#702C3B] transition-colors hover:text-[#51202C]"
+                                    className="group inline-flex items-center gap-2 text-sm font-semibold text-brand transition-colors hover:text-[#51202C]"
                                 >
                                     Book an appointment
                                     <ArrowUpRight

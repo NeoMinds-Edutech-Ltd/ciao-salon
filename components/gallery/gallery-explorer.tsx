@@ -112,8 +112,8 @@ export function GalleryExplorer({
                                 aria-pressed={isActive}
                                 onClick={() => setActiveCategory(category.value)}
                                 className={`shrink-0 border px-4 py-3 text-xs font-semibold transition-colors duration-200 sm:px-5 ${isActive
-                                        ? "border-[#702C3B] bg-[#702C3B] text-white"
-                                        : "border-[#E7E0D7] bg-white text-[#77716B] hover:border-[#702C3B]/50 hover:text-[#702C3B]"
+                                        ? "border-brand bg-brand text-white"
+                                        : "border-[#E7E0D7] bg-white text-[#77716B] hover:border-brand/50 hover:text-brand"
                                     }`}
                             >
                                 {category.label}
@@ -137,7 +137,7 @@ export function GalleryExplorer({
                     <button
                         type="button"
                         onClick={() => setActiveCategory("All")}
-                        className="text-xs font-semibold text-[#702C3B] underline underline-offset-4 hover:text-[#51202C]"
+                        className="text-xs font-semibold text-brand underline underline-offset-4 hover:text-[#51202C]"
                     >
                         Clear filter
                     </button>
