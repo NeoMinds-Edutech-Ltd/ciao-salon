@@ -125,7 +125,7 @@ const currentYear = new Date().getFullYear();
 
 export function Footer() {
     return (
-        <footer className="bg-background-dark text-white">
+        <footer className="bg-background-dark text-white mt-10">
             <Container>
                 <div className="grid gap-12 py-16 sm:py-20 lg:grid-cols-[1.4fr_0.7fr_0.7fr_1fr] lg:gap-10">
                     {/* Brand */}
