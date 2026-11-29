@@ -273,7 +273,7 @@ export function ServiceExplorer({
                     <Scissors
                         size={30}
                         strokeWidth={1.2}
-                        className="mx-auto mb-4 text-[#A65C68]"
+                        className="mx-auto mb-4 text-brand-light"
                     />
 
                     <h3 className="font-[var(--font-playfair)] text-2xl text-[#252220]">
@@ -542,7 +542,7 @@ export function ServiceExplorer({
 //                     <Scissors
 //                         size={30}
 //                         strokeWidth={1.2}
-//                         className="mx-auto mb-4 text-[#A65C68]"
+//                         className="mx-auto mb-4 text-brand-light"
 //                     />
 //                     <h3 className="font-[var(--font-playfair)] text-2xl text-[#252220]">
 //                         No services found

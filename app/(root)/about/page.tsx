@@ -274,7 +274,7 @@ export default function AboutPage() {
                             {experiencePoints.map((point, index) => (
                                 <StaggerItem key={point.title}>
                                     <div className="grid gap-4 py-8 sm:grid-cols-[60px_1fr] sm:gap-7">
-                                        <span className="font-[family-name:var(--font-playfair)] text-2xl text-[#A65C68]">
+                                        <span className="font-[family-name:var(--font-playfair)] text-2xl text-brand-light">
                                             0{index + 1}
                                         </span>
 

@@ -251,7 +251,7 @@ export default function ContactPage() {
 
                                         <span
                                             className={`text-sm ${item.hours.toLowerCase() === "closed"
-                                                    ? "text-[#A65C68]"
+                                                ? "text-brand-light"
                                                     : "text-[#77716B]"
                                                 }`}
                                         >

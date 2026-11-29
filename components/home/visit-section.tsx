@@ -89,7 +89,7 @@ export function VisitSection() {
 
                                         <span
                                             className={`text-right text-sm ${item.time === "Closed"
-                                                    ? "text-[#A65C68]"
+                                                ? "text-brand-light"
                                                     : "text-[#77716B]"
                                                 }`}
                                         >

@@ -474,7 +474,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                         onClick={() => setSelectedBarberId("")}
                                         className={`flex min-h-24 items-center gap-4 border p-4 text-left transition-colors ${selectedBarberId === ""
                                                 ? "border-brand bg-brand/[0.04]"
-                                                : "border-[#E7E0D7] hover:border-[#A65C68]"
+                                                : "border-[#E7E0D7] hover:border-brand-light"
                                             }`}
                                     >
                                         <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#F0EBE3] text-brand">
@@ -503,7 +503,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                                 onClick={() => setSelectedBarberId(barber.id)}
                                                 className={`flex min-h-24 items-center gap-4 border p-4 text-left transition-colors ${selected
                                                         ? "border-brand bg-brand/[0.04]"
-                                                        : "border-[#E7E0D7] hover:border-[#A65C68]"
+                                                        : "border-[#E7E0D7] hover:border-brand-light"
                                                     }`}
                                             >
                                                 <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full bg-[#F0EBE3]">
@@ -638,7 +638,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                                 onClick={() => setSelectedSlot(slot)}
                                                 className={`border px-3 py-4 text-center transition-colors ${selected
                                                         ? "border-brand bg-brand text-white"
-                                                        : "border-[#E7E0D7] text-[#252220] hover:border-[#A65C68]"
+                                                        : "border-[#E7E0D7] text-[#252220] hover:border-brand-light"
                                                     }`}
                                             >
                                                 <span className="block text-sm font-semibold">
