@@ -185,7 +185,7 @@ export default function AboutPage() {
 
                             <div className="mt-7 flex items-center gap-4">
                                 <span className="h-10 w-1 bg-brand" />
-                                <p className="font-[family-name:var(--font-playfair)] text-xl italic text-[#51202C]">
+                                <p className="font-[family-name:var(--font-playfair)] text-xl italic text-brand-dark">
                                     Good grooming. A better feeling.
                                 </p>
                             </div>

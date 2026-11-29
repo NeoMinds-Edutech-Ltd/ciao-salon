@@ -52,7 +52,7 @@ export default function GalleryPage() {
 
                                 <Link
                                     href="#gallery-collection"
-                                    className="group mt-7 inline-flex items-center gap-3 text-sm font-semibold text-brand transition-colors hover:text-[#51202C]"
+                                    className="group mt-7 inline-flex items-center gap-3 text-sm font-semibold text-brand transition-colors hover:text-brand-dark"
                                 >
                                     Explore the gallery
                                     <ArrowDown
@@ -109,7 +109,7 @@ export default function GalleryPage() {
                         <Reveal direction="up">
                             <Link
                                 href="/book"
-                                className="group inline-flex min-h-14 shrink-0 items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-[#51202C] active:scale-[0.98]"
+                                className="group inline-flex min-h-14 shrink-0 items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-brand-dark active:scale-[0.98]"
                             >
                                 Book an appointment
                                 <ArrowUpRight

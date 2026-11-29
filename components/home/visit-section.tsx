@@ -102,7 +102,7 @@ export function VisitSection() {
                             <div className="mt-9 border-t border-[#E7E0D7] pt-6">
                                 <Link
                                     href="/book"
-                                    className="group inline-flex items-center gap-2 text-sm font-semibold text-brand transition-colors hover:text-[#51202C]"
+                                    className="group inline-flex items-center gap-2 text-sm font-semibold text-brand transition-colors hover:text-brand-dark"
                                 >
                                     Book an appointment
                                     <ArrowUpRight

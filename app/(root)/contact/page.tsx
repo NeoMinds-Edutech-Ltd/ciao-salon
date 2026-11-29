@@ -107,7 +107,7 @@ export default function ContactPage() {
                                             href={mapsUrl}
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            className="mt-3 inline-flex items-center gap-2 text-xs font-semibold text-brand transition-colors hover:text-[#51202C]"
+                                            className="mt-3 inline-flex items-center gap-2 text-xs font-semibold text-brand transition-colors hover:text-brand-dark"
                                         >
                                             Get directions
                                             <ArrowUpRight size={15} />
@@ -292,7 +292,7 @@ export default function ContactPage() {
                             href={mapsUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-brand transition-colors hover:text-[#51202C]"
+                            className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-brand transition-colors hover:text-brand-dark"
                         >
                             Open in Google Maps
                             <ArrowUpRight size={17} />

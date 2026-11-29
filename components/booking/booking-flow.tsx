@@ -855,7 +855,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
 
                             <Link
                                 href="/"
-                                className="mt-8 inline-flex items-center justify-center gap-2 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#51202C]"
+                                className="mt-8 inline-flex items-center justify-center gap-2 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-brand-dark"
                             >
                                 Back to homepage
                                 <ArrowRight size={16} />
@@ -883,7 +883,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                         (step === 0 && loadingBarbers) ||
                                         (step === 2 && (!selectedSlot || loadingSlots))
                                     }
-                                    className="inline-flex items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#51202C] disabled:cursor-not-allowed disabled:opacity-50"
+                                    className="inline-flex items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-brand-dark disabled:cursor-not-allowed disabled:opacity-50"
                                 >
                                     Continue
                                     <ArrowRight size={16} />
@@ -893,7 +893,7 @@ export function BookingFlow({ service }: BookingFlowProps) {
                                     type="button"
                                     onClick={submitBooking}
                                     disabled={submitting}
-                                    className="inline-flex items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#51202C] disabled:cursor-not-allowed disabled:opacity-60"
+                                    className="inline-flex items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-brand-dark disabled:cursor-not-allowed disabled:opacity-60"
                                 >
                                     {submitting ? (
                                         <>

@@ -137,7 +137,7 @@ export function GalleryExplorer({
                     <button
                         type="button"
                         onClick={() => setActiveCategory("All")}
-                        className="text-xs font-semibold text-brand underline underline-offset-4 hover:text-[#51202C]"
+                        className="text-xs font-semibold text-brand underline underline-offset-4 hover:text-brand-dark"
                     >
                         Clear filter
                     </button>

@@ -96,7 +96,7 @@ export function ContactForm() {
                 <button
                     type="button"
                     onClick={() => setStatus("idle")}
-                    className="mt-8 text-sm font-semibold text-brand underline underline-offset-4 transition-colors hover:text-[#51202C]"
+                    className="mt-8 text-sm font-semibold text-brand underline underline-offset-4 transition-colors hover:text-brand-dark"
                 >
                     Send another message
                 </button>
@@ -256,7 +256,7 @@ export function ContactForm() {
                 <button
                     type="submit"
                     disabled={status === "submitting"}
-                    className="inline-flex min-h-14 items-center justify-center gap-3 bg-brand px-7 text-sm font-semibold text-white transition-colors duration-300 hover:bg-[#51202C] disabled:cursor-not-allowed disabled:opacity-60"
+                    className="inline-flex min-h-14 items-center justify-center gap-3 bg-brand px-7 text-sm font-semibold text-white transition-colors duration-300 hover:bg-brand-dark disabled:cursor-not-allowed disabled:opacity-60"
                 >
                     {status === "submitting" ? (
                         <>

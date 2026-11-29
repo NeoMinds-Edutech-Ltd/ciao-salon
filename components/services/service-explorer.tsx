@@ -242,7 +242,7 @@ export function ServiceExplorer({
                     <button
                         type="button"
                         onClick={() => setActiveCategory("All")}
-                        className="shrink-0 text-xs font-semibold text-brand underline underline-offset-4 transition-colors hover:text-[#51202C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+                        className="shrink-0 text-xs font-semibold text-brand underline underline-offset-4 transition-colors hover:text-brand-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
                     >
                         Clear filter
                     </button>
@@ -287,7 +287,7 @@ export function ServiceExplorer({
                     <button
                         type="button"
                         onClick={() => setActiveCategory("All")}
-                        className="mt-5 text-sm font-semibold text-brand underline underline-offset-4 hover:text-[#51202C]"
+                        className="mt-5 text-sm font-semibold text-brand underline underline-offset-4 hover:text-brand-dark"
                     >
                         View all services
                     </button>
@@ -515,7 +515,7 @@ export function ServiceExplorer({
 //                     <button
 //                         type="button"
 //                         onClick={() => setActiveCategory("All")}
-//                         className="text-xs font-semibold text-brand underline underline-offset-4 transition-colors hover:text-[#51202C]"
+//                         className="text-xs font-semibold text-brand underline underline-offset-4 transition-colors hover:text-brand-dark"
 //                     >
 //                         Clear filter
 //                     </button>
