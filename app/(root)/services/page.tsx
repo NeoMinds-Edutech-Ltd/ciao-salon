@@ -149,7 +149,7 @@ async function ServicesContent() {
                         <Reveal direction="up">
                             <Link
                                 href="/book"
-                                className="group inline-flex min-h-14 shrink-0 items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-brand-dark active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
+                                className="group inline-flex min-h-14 shrink-0 items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold !text-white transition-colors duration-300 hover:bg-brand-dark active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
                             >
                                 Book an appointment
                                 <ArrowUpRight
@@ -271,7 +271,7 @@ async function ServicesContent() {
 //                         <Reveal direction="up">
 //                             <Link
 //                                 href="/book"
-//                                 className="group inline-flex min-h-14 shrink-0 items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-brand-dark active:scale-[0.98]"
+//                                 className="group inline-flex min-h-14 shrink-0 items-center justify-center gap-3 bg-brand px-7 py-4 text-sm font-semibold !text-white transition-colors duration-300 hover:bg-brand-dark active:scale-[0.98]"
 //                             >
 //                                 Book an appointment
 //                                 <ArrowUpRight
