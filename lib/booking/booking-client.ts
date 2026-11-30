@@ -41,16 +41,29 @@ export type AppointmentPayload = {
 };
 
 export type CreatedAppointment = {
-    id?: string;
+    id: string;
     bookingReference: string;
     startAt: string;
     endAt: string;
     status: string;
-    serviceName?: string;
-    barber?: {
+    serviceName: string;
+    durationMinutes: number;
+    price: number;
+    currency: string;
+    customer: {
+        firstName: string;
+        lastName: string;
+        email: string | null;
+        phone: string;
+    };
+    barber: {
+        id: string;
         name: string;
+        slug: string;
+        image: string | null;
     };
 };
+
 
 async function request<T>(
     url: string,
@@ -87,10 +100,10 @@ export async function fetchBookingService(slug: string) {
 
 export async function fetchBarbers() {
     const response = await request<
-        { barbers?: BookingBarber[] } | BookingBarber[]
+        { data: {barbers?: BookingBarber[] }} | BookingBarber[]
     >("/api/booking/barbers");
 
-    return Array.isArray(response) ? response : response.barbers ?? [];
+    return Array.isArray(response) ? response : response.data.barbers ?? [];
 }
 
 export async function fetchAvailability(
@@ -108,21 +121,30 @@ export async function fetchAvailability(
     }
 
     const response = await request<
-        { slots?: AvailableSlot[] } | AvailableSlot[]
+        { data: {slots?: AvailableSlot[] }} | AvailableSlot[]
     >(`/api/booking/availability?${params.toString()}`);
 
-    return Array.isArray(response) ? response : response.slots ?? [];
+    return Array.isArray(response) ? response : response.data.slots ?? [];
 }
 
+
 export async function createAppointment(payload: AppointmentPayload) {
-    const response = await request<
-        { appointment: CreatedAppointment } | CreatedAppointment
-    >("/api/booking/appointments", {
+    const response = await request<{
+        success: boolean;
+        message: string;
+        data: {
+            appointment: CreatedAppointment;
+        };
+    }>("/api/booking/appointments", {
         method: "POST",
         body: JSON.stringify(payload),
     });
 
-    return "appointment" in response
-        ? response.appointment
-        : response;
+    if (!response.success || !response.data?.appointment) {
+        throw new Error(
+            response.message || "Your appointment could not be created.",
+        );
+    }
+
+    return response.data.appointment;
 }

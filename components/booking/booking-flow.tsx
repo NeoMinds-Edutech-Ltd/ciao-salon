@@ -96,14 +96,23 @@ function formatCalendarDate(dateString: string) {
 }
 
 // An appointment startAt value is an actual timestamp, so display it in Houston time.
-function formatAppointmentDate(dateString: string) {
+function formatAppointmentDate(dateString?: string | Date | null) {
+    if (!dateString) return "";
+
+    const date = dateString instanceof Date
+        ? dateString
+        : new Date(dateString);
+
+    if (Number.isNaN(date.getTime())) {
+        return "";
+    }
+
     return new Intl.DateTimeFormat("en-US", {
-        timeZone: "America/Chicago",
         weekday: "long",
         month: "long",
         day: "numeric",
         year: "numeric",
-    }).format(new Date(dateString));
+    }).format(date);
 }
 
 function formatTime(dateString: string) {
