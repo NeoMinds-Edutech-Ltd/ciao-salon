@@ -12,7 +12,36 @@ export function getBookingErrorMessage(error: unknown): {
             };
         }
 
+        // if (error.code === "P2002") {
+        //     return {
+        //         status: 409,
+        //         message: "Some of the submitted information already exists.",
+        //     };
+        // }
+
         if (error.code === "P2002") {
+            const target = error.meta?.target;
+
+            if (
+                Array.isArray(target) &&
+                target.includes("phone")
+            ) {
+                return {
+                    status: 409,
+                    message: "This phone number is already associated with another customer.",
+                };
+            }
+
+            if (
+                Array.isArray(target) &&
+                target.includes("email")
+            ) {
+                return {
+                    status: 409,
+                    message: "This email address is already associated with another customer.",
+                };
+            }
+
             return {
                 status: 409,
                 message: "Some of the submitted information already exists.",

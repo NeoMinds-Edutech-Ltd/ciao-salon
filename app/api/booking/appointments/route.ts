@@ -170,26 +170,63 @@ export async function POST(request: NextRequest) {
                         const endAt = new Date(slot.endAt);
 
                         // Create a customer or update their existing record.
-                        const customer = await transaction.customer.upsert({
+                        // const customer = await transaction.customer.upsert({
+                        //     where: {
+                        //         phone: input.phone,
+                        //     },
+                        //     create: {
+                        //         firstName: input.firstName,
+                        //         lastName: input.lastName,
+                        //         email: input.email ?? null,
+                        //         phone: input.phone,
+                        //     },
+                        //     update: {
+                        //         firstName: input.firstName,
+                        //         lastName: input.lastName,
+                        //         ...(input.email
+                        //             ? {
+                        //                 email: input.email,
+                        //             }
+                        //             : {}),
+                        //     },
+                        // });
+
+
+                        const existingCustomer = await transaction.customer.findFirst({
                             where: {
-                                phone: input.phone,
-                            },
-                            create: {
-                                firstName: input.firstName,
-                                lastName: input.lastName,
-                                email: input.email ?? null,
-                                phone: input.phone,
-                            },
-                            update: {
-                                firstName: input.firstName,
-                                lastName: input.lastName,
-                                ...(input.email
-                                    ? {
-                                        email: input.email,
-                                    }
-                                    : {}),
+                                OR: [
+                                    { phone: input.phone },
+                                    ...(input.email
+                                        ? [{ email: input.email }]
+                                        : []),
+                                ],
                             },
                         });
+
+                        // Create or update the customer.
+                        const customer = existingCustomer
+                            ? await transaction.customer.update({
+                                where: {
+                                    id: existingCustomer.id,
+                                },
+                                data: {
+                                    firstName: input.firstName,
+                                    lastName: input.lastName,
+                                    phone: input.phone,
+                                    ...(input.email
+                                        ? { email: input.email }
+                                        : {}),
+                                },
+                            })
+                            : await transaction.customer.create({
+                                data: {
+                                    firstName: input.firstName,
+                                    lastName: input.lastName,
+                                    email: input.email ?? null,
+                                    phone: input.phone,
+                                },
+                            });
+
 
                         // A booking reference is generated on the server.
                         const bookingReference =
